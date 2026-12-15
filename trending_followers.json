@@ -1,19 +1,23 @@
 [
   {
-    "appid": 2272360,
-    "name": "Warhammer 40,000: Dawn of War IV"
-  },
-  {
     "appid": 4139890,
     "name": "TROLLHEIM: GNOMES"
+  },
+  {
+    "appid": 3230960,
+    "name": "EXODUS"
   },
   {
     "appid": 2828020,
     "name": "Citystate Metropolis"
   },
   {
-    "appid": 3230960,
-    "name": "EXODUS"
+    "appid": 3797790,
+    "name": "Abyssal Lapidary"
+  },
+  {
+    "appid": 2272360,
+    "name": "Warhammer 40,000: Dawn of War IV"
   },
   {
     "appid": 5275590,
@@ -28,56 +32,36 @@
     "name": "Hollow Knight: Silksong"
   },
   {
-    "appid": 2916700,
-    "name": "Attack on Titan 3 / A.O.T. 3"
-  },
-  {
-    "appid": 2870790,
-    "name": "Dumpster Gang"
-  },
-  {
-    "appid": 4115450,
-    "name": "Phantom Blade Zero"
-  },
-  {
-    "appid": 1752080,
-    "name": "HUNGER"
-  },
-  {
     "appid": 4266320,
     "name": "Injustice™ 3"
+  },
+  {
+    "appid": 4245560,
+    "name": "Spyro™: A Realm Beyond"
   },
   {
     "appid": 3156770,
     "name": "Witchfire"
   },
   {
-    "appid": 548430,
-    "name": "Deep Rock Galactic"
-  },
-  {
-    "appid": 3797790,
-    "name": "Abyssal Lapidary"
+    "appid": 2916700,
+    "name": "Attack on Titan 3 / A.O.T. 3"
   },
   {
     "appid": 3384600,
     "name": "Professor Layton and the New World of Steam"
   },
   {
-    "appid": 1091500,
-    "name": "Cyberpunk 2077"
+    "appid": 4115450,
+    "name": "Phantom Blade Zero"
   },
   {
-    "appid": 1799840,
-    "name": "Queen's Domain"
+    "appid": 2870790,
+    "name": "Dumpster Gang"
   },
   {
     "appid": 204450,
     "name": "Call of Juarez: Gunslinger"
-  },
-  {
-    "appid": 2590240,
-    "name": "METRO 2039"
   },
   {
     "appid": 2659460,
@@ -92,176 +76,188 @@
     "name": "SCRAPSCRAP"
   },
   {
-    "appid": 4245560,
-    "name": "Spyro™: A Realm Beyond"
+    "appid": 1752080,
+    "name": "HUNGER"
+  },
+  {
+    "appid": 5533400,
+    "name": "Dropnauts"
+  },
+  {
+    "appid": 2590240,
+    "name": "METRO 2039"
+  },
+  {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077"
   },
   {
     "appid": 3065800,
     "name": "Marathon"
   },
   {
-    "appid": 4452700,
-    "name": "STAGE TOUR"
+    "appid": 548430,
+    "name": "Deep Rock Galactic"
   },
   {
-    "appid": 2406770,
-    "name": "Bodycam"
-  },
-  {
-    "appid": 1478500,
-    "name": "Big Walk"
-  },
-  {
-    "appid": 227300,
-    "name": "Euro Truck Simulator 2"
+    "appid": 1799840,
+    "name": "Queen's Domain"
   },
   {
     "appid": 4767480,
     "name": "Lords of the Fallen II"
   },
   {
-    "appid": 3419080,
-    "name": "The Regreening"
+    "appid": 1478500,
+    "name": "Big Walk"
+  },
+  {
+    "appid": 4452700,
+    "name": "STAGE TOUR"
+  },
+  {
+    "appid": 5497770,
+    "name": "Slimetopia"
   },
   {
     "appid": 2246340,
     "name": "Monster Hunter Wilds"
   },
   {
-    "appid": 108600,
-    "name": "Project Zomboid"
-  },
-  {
-    "appid": 3764200,
-    "name": "Resident Evil Requiem"
-  },
-  {
     "appid": 4010050,
     "name": "Rule of Iron: Dark Age"
   },
   {
-    "appid": 413150,
-    "name": "Stardew Valley"
-  },
-  {
-    "appid": 2399830,
-    "name": "ARK: Survival Ascended"
+    "appid": 108600,
+    "name": "Project Zomboid"
   },
   {
     "appid": 3558670,
     "name": "Tomb Raider: Legacy of Atlantis"
   },
   {
-    "appid": 518790,
-    "name": "theHunter: Call of the Wild™"
+    "appid": 3764200,
+    "name": "Resident Evil Requiem"
   },
   {
-    "appid": 4084710,
-    "name": "Rayman Legends Retold"
-  },
-  {
-    "appid": 4348910,
-    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
-  },
-  {
-    "appid": 1764530,
-    "name": "Sailwind"
+    "appid": 2406770,
+    "name": "Bodycam"
   },
   {
     "appid": 4595550,
     "name": "Cozy Liora"
   },
   {
-    "appid": 1144200,
-    "name": "Ready or Not"
-  },
-  {
-    "appid": 1245620,
-    "name": "ELDEN RING"
-  },
-  {
-    "appid": 252490,
-    "name": "Rust"
-  },
-  {
-    "appid": 3224600,
-    "name": "Am I Nima"
-  },
-  {
-    "appid": 550,
-    "name": "Left 4 Dead 2"
-  },
-  {
-    "appid": 4019220,
-    "name": "Dressmaker"
-  },
-  {
-    "appid": 4314170,
-    "name": "Jibbers"
-  },
-  {
-    "appid": 2547010,
-    "name": "Mik"
-  },
-  {
-    "appid": 367520,
-    "name": "Hollow Knight"
-  },
-  {
-    "appid": 361420,
-    "name": "ASTRONEER"
-  },
-  {
-    "appid": 2483190,
-    "name": "Forza Horizon 6"
-  },
-  {
-    "appid": 2288340,
-    "name": "ACE COMBAT 8: WINGS OF THEVE"
+    "appid": 2399830,
+    "name": "ARK: Survival Ascended"
   },
   {
     "appid": 4824220,
     "name": "Meltdown Crew"
   },
   {
-    "appid": 3321460,
-    "name": "Crimson Desert Enhanced"
-  },
-  {
-    "appid": 2481240,
-    "name": "HavenCraft"
-  },
-  {
-    "appid": 5415420,
-    "name": "HITLER BACKROOMS"
-  },
-  {
-    "appid": 4522410,
-    "name": "Ember Express"
-  },
-  {
-    "appid": 4354570,
-    "name": "FINAL FANTASY VII REVELATION"
-  },
-  {
-    "appid": 3788110,
-    "name": "DungeonBox"
-  },
-  {
-    "appid": 3357650,
-    "name": "PRAGMATA"
-  },
-  {
-    "appid": 1374490,
-    "name": "RuneScape: Dragonwilds"
+    "appid": 1764530,
+    "name": "Sailwind"
   },
   {
     "appid": 5571410,
     "name": "SEND MORE MEN"
   },
   {
+    "appid": 227300,
+    "name": "Euro Truck Simulator 2"
+  },
+  {
+    "appid": 3419080,
+    "name": "The Regreening"
+  },
+  {
+    "appid": 4084710,
+    "name": "Rayman Legends Retold"
+  },
+  {
+    "appid": 361420,
+    "name": "ASTRONEER"
+  },
+  {
+    "appid": 3585490,
+    "name": "Standard Procedures"
+  },
+  {
     "appid": 3061930,
     "name": "CLUTCH"
+  },
+  {
+    "appid": 413150,
+    "name": "Stardew Valley"
+  },
+  {
+    "appid": 518790,
+    "name": "theHunter: Call of the Wild™"
+  },
+  {
+    "appid": 4873130,
+    "name": "MMOS: MMO Simulator"
+  },
+  {
+    "appid": 5415420,
+    "name": "HITLER BACKROOMS"
+  },
+  {
+    "appid": 3224600,
+    "name": "Am I Nima"
+  },
+  {
+    "appid": 5484940,
+    "name": "World League Football"
+  },
+  {
+    "appid": 4247230,
+    "name": "GONE DIGGING"
+  },
+  {
+    "appid": 367520,
+    "name": "Hollow Knight"
+  },
+  {
+    "appid": 4348910,
+    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim"
+  },
+  {
+    "appid": 252490,
+    "name": "Rust"
+  },
+  {
+    "appid": 4522410,
+    "name": "Ember Express"
+  },
+  {
+    "appid": 5458740,
+    "name": "DataCenter Tycoon"
+  },
+  {
+    "appid": 2481240,
+    "name": "HavenCraft"
+  },
+  {
+    "appid": 2288340,
+    "name": "ACE COMBAT 8: WINGS OF THEVE"
+  },
+  {
+    "appid": 2547010,
+    "name": "Mik"
+  },
+  {
+    "appid": 4354570,
+    "name": "FINAL FANTASY VII REVELATION"
+  },
+  {
+    "appid": 550,
+    "name": "Left 4 Dead 2"
+  },
+  {
+    "appid": 1245620,
+    "name": "ELDEN RING"
   },
   {
     "appid": 5643690,
@@ -272,1120 +268,904 @@
     "name": "Spyro™ Reignited Trilogy"
   },
   {
-    "appid": 250900,
-    "name": "The Binding of Isaac: Rebirth"
+    "appid": 1374490,
+    "name": "RuneScape: Dragonwilds"
   },
   {
-    "appid": 3751260,
-    "name": "The Blood of Dawnwalker"
+    "appid": 1144200,
+    "name": "Ready or Not"
   },
   {
-    "appid": 1962700,
-    "name": "Subnautica 2"
-  },
-  {
-    "appid": 5185890,
-    "name": "Zombies Aren't Real"
-  },
-  {
-    "appid": 5484940,
-    "name": "World League Football"
+    "appid": 2483190,
+    "name": "Forza Horizon 6"
   },
   {
     "appid": 1911610,
     "name": "Windblown"
   },
   {
-    "appid": 3161310,
-    "name": "Hela: of Mice & Magic"
-  },
-  {
-    "appid": 1426210,
-    "name": "It Takes Two"
-  },
-  {
-    "appid": 1635500,
-    "name": "Elements Destiny"
+    "appid": 4019220,
+    "name": "Dressmaker"
   },
   {
     "appid": 534380,
     "name": "Dying Light 2 Stay Human: Reloaded Edition"
   },
   {
-    "appid": 5138990,
-    "name": "Unharvest"
+    "appid": 3321460,
+    "name": "Crimson Desert Enhanced"
   },
   {
-    "appid": 1361210,
-    "name": "Warhammer 40,000: Darktide"
+    "appid": 4314170,
+    "name": "Jibbers"
   },
   {
-    "appid": 105600,
-    "name": "Terraria"
-  },
-  {
-    "appid": 1203620,
-    "name": "Enshrouded"
-  },
-  {
-    "appid": 2050650,
-    "name": "Resident Evil 4"
-  },
-  {
-    "appid": 4411580,
-    "name": "Geareo"
-  },
-  {
-    "appid": 346110,
-    "name": "ARK: Survival Evolved"
-  },
-  {
-    "appid": 5427110,
-    "name": "Lost Bitcoin"
-  },
-  {
-    "appid": 3768760,
-    "name": "007 First Light"
-  },
-  {
-    "appid": 3123420,
-    "name": "Navigator Project"
-  },
-  {
-    "appid": 1304930,
-    "name": "The Outlast Trials"
-  },
-  {
-    "appid": 2057760,
-    "name": "Esoteric Ebb"
-  },
-  {
-    "appid": 2914150,
-    "name": "Yunyun Syndrome!? Rhythm Psychosis"
-  },
-  {
-    "appid": 2686630,
-    "name": "Voyagers of Nera"
-  },
-  {
-    "appid": 284160,
-    "name": "BeamNG.drive"
-  },
-  {
-    "appid": 1198970,
-    "name": "I Am Jesus Christ"
-  },
-  {
-    "appid": 2097940,
-    "name": "Theatre of War: Rearmed"
-  },
-  {
-    "appid": 1623730,
-    "name": "Palworld"
-  },
-  {
-    "appid": 1875580,
-    "name": "Mina the Hollower"
-  },
-  {
-    "appid": 990080,
-    "name": "Hogwarts Legacy"
-  },
-  {
-    "appid": 1867240,
-    "name": "WARDOGS"
-  },
-  {
-    "appid": 2183900,
-    "name": "Warhammer 40,000: Space Marine 2"
-  },
-  {
-    "appid": 1888160,
-    "name": "ARMORED CORE™ VI FIRES OF RUBICON™"
-  },
-  {
-    "appid": 394360,
-    "name": "Hearts of Iron IV"
-  },
-  {
-    "appid": 239140,
-    "name": "Dying Light"
-  },
-  {
-    "appid": 949230,
-    "name": "Cities: Skylines II"
-  },
-  {
-    "appid": 2254990,
-    "name": "Permafrost"
-  },
-  {
-    "appid": 1659040,
-    "name": "HITMAN World of Assassination"
-  },
-  {
-    "appid": 5167550,
-    "name": "MAR: Millions Are Rising"
-  },
-  {
-    "appid": 221100,
-    "name": "DayZ"
-  },
-  {
-    "appid": 4080220,
-    "name": "EA SPORTS FC™ 27"
-  },
-  {
-    "appid": 2358720,
-    "name": "Black Myth: Wukong"
-  },
-  {
-    "appid": 4078430,
-    "name": "STAR WARS: Galactic Racer™"
-  },
-  {
-    "appid": 261550,
-    "name": "Mount & Blade II: Bannerlord"
-  },
-  {
-    "appid": 2208920,
-    "name": "Assassin's Creed Valhalla"
-  },
-  {
-    "appid": 5458740,
-    "name": "DataCenter Tycoon"
-  },
-  {
-    "appid": 5152560,
-    "name": "Quadrillion Carrots"
-  },
-  {
-    "appid": 2932450,
-    "name": "Airsoft Online"
-  },
-  {
-    "appid": 1209970,
-    "name": "Blind Descent"
-  },
-  {
-    "appid": 3284200,
-    "name": "Muri: Wildwoods"
-  },
-  {
-    "appid": 2186680,
-    "name": "Warhammer 40,000: Rogue Trader"
-  },
-  {
-    "appid": 2975950,
-    "name": "Solasta II"
-  },
-  {
-    "appid": 376210,
-    "name": "The Isle"
-  },
-  {
-    "appid": 2001120,
-    "name": "Split Fiction"
-  },
-  {
-    "appid": 1268750,
-    "name": "Starship Troopers: Extermination"
-  },
-  {
-    "appid": 5527800,
-    "name": "No Asteroids"
-  },
-  {
-    "appid": 2333000,
-    "name": "Silver Pines"
-  },
-  {
-    "appid": 3751230,
-    "name": "Danganronpa 2x2"
-  },
-  {
-    "appid": 4576490,
-    "name": "Casualties: Unknown"
-  },
-  {
-    "appid": 4738100,
-    "name": "10 Million Pixels"
-  },
-  {
-    "appid": 5401810,
-    "name": "A Wasteland Full of Cats"
-  },
-  {
-    "appid": 2958130,
-    "name": "Jurassic World Evolution 3"
-  },
-  {
-    "appid": 5208540,
-    "name": "How to Hunt"
-  },
-  {
-    "appid": 3241660,
-    "name": "R.E.P.O."
-  },
-  {
-    "appid": 4200960,
-    "name": "Thief: The Dark Project Remastered"
-  },
-  {
-    "appid": 553850,
-    "name": "HELLDIVERS™ 2"
+    "appid": 1635500,
+    "name": "Elements Destiny"
   },
   {
     "appid": 4745300,
     "name": "Flightline: Airline Sim"
   },
   {
-    "appid": 2249060,
-    "name": "Edenfall: Legacy of the First Wardens"
+    "appid": 5427110,
+    "name": "Lost Bitcoin"
   },
   {
-    "appid": 4000,
-    "name": "Garry's Mod"
+    "appid": 3751260,
+    "name": "The Blood of Dawnwalker"
   },
   {
-    "appid": 3058630,
-    "name": "Assetto Corsa EVO"
+    "appid": 1198970,
+    "name": "I Am Jesus Christ"
   },
   {
-    "appid": 2835570,
-    "name": "Buckshot Roulette"
+    "appid": 3123420,
+    "name": "Navigator Project"
   },
   {
-    "appid": 4873130,
-    "name": "MMOS: MMO Simulator"
+    "appid": 2914150,
+    "name": "Yunyun Syndrome!? Rhythm Psychosis"
   },
   {
-    "appid": 3629430,
-    "name": "DREADMOOR"
+    "appid": 1875580,
+    "name": "Mina the Hollower"
   },
   {
-    "appid": 12210,
-    "name": "Grand Theft Auto IV: The Complete Edition"
+    "appid": 4411580,
+    "name": "Geareo"
   },
   {
-    "appid": 294100,
-    "name": "RimWorld"
+    "appid": 1426210,
+    "name": "It Takes Two"
   },
   {
-    "appid": 2947440,
-    "name": "SILENT HILL f"
+    "appid": 5138990,
+    "name": "Unharvest"
   },
   {
-    "appid": 1151340,
-    "name": "Fallout 76"
+    "appid": 5401810,
+    "name": "A Wasteland Full of Cats"
   },
   {
-    "appid": 3681610,
-    "name": "DRAGON QUEST MONSTERS: The Withered World"
+    "appid": 5185890,
+    "name": "Zombies Aren't Real"
   },
   {
-    "appid": 4001890,
-    "name": "How to Fish"
+    "appid": 5152560,
+    "name": "Quadrillion Carrots"
   },
   {
-    "appid": 244210,
-    "name": "Assetto Corsa"
+    "appid": 1888160,
+    "name": "ARMORED CORE™ VI FIRES OF RUBICON™"
   },
   {
-    "appid": 2262630,
-    "name": "Wish Upon A Llama"
+    "appid": 1304930,
+    "name": "The Outlast Trials"
   },
   {
-    "appid": 5507200,
-    "name": "Breeder Protocol"
+    "appid": 3788110,
+    "name": "DungeonBox"
   },
   {
-    "appid": 3932890,
-    "name": "Escape from Tarkov"
+    "appid": 2686630,
+    "name": "Voyagers of Nera"
   },
   {
-    "appid": 8870,
-    "name": "BioShock Infinite: Legacy Edition"
+    "appid": 2208920,
+    "name": "Assassin's Creed Valhalla"
   },
   {
-    "appid": 1808500,
-    "name": "ARC Raiders"
+    "appid": 3768760,
+    "name": "007 First Light"
   },
   {
-    "appid": 5589670,
-    "name": "Stuck On Me"
+    "appid": 250900,
+    "name": "The Binding of Isaac: Rebirth"
   },
   {
-    "appid": 2868840,
-    "name": "Slay the Spire 2"
+    "appid": 105600,
+    "name": "Terraria"
   },
   {
-    "appid": 3219030,
-    "name": "Planet Zoo 2"
+    "appid": 1361210,
+    "name": "Warhammer 40,000: Darktide"
   },
   {
-    "appid": 5175310,
-    "name": "Worst Class Ever"
+    "appid": 239140,
+    "name": "Dying Light"
   },
   {
-    "appid": 2929250,
-    "name": "over the hill"
+    "appid": 346110,
+    "name": "ARK: Survival Evolved"
   },
   {
-    "appid": 3218230,
-    "name": "ArcheAge Chronicles"
+    "appid": 2975950,
+    "name": "Solasta II"
   },
   {
-    "appid": 5112150,
-    "name": "Steel Wolverines: Modern Armored Combat"
+    "appid": 4738100,
+    "name": "10 Million Pixels"
   },
   {
-    "appid": 2987920,
-    "name": "FPV Military Kamikaze Drone Simulator"
+    "appid": 5441010,
+    "name": "Zombie Recorder: Undead Divas"
   },
   {
-    "appid": 2300320,
-    "name": "Farming Simulator 25"
+    "appid": 1623730,
+    "name": "Palworld"
   },
   {
-    "appid": 4530370,
-    "name": "Football Manager 27"
+    "appid": 4080220,
+    "name": "EA SPORTS FC™ 27"
   },
   {
-    "appid": 4504970,
-    "name": "AetherCycle"
+    "appid": 2050650,
+    "name": "Resident Evil 4"
   },
   {
-    "appid": 3259780,
-    "name": "FINAL FANTASY RESONANCE"
+    "appid": 3161310,
+    "name": "Hela: of Mice & Magic"
   },
   {
-    "appid": 2453660,
-    "name": "Hoop Land"
+    "appid": 3751230,
+    "name": "Danganronpa 2x2"
   },
   {
-    "appid": 2963950,
-    "name": "Persona 4 Revival"
+    "appid": 1962700,
+    "name": "Subnautica 2"
   },
   {
-    "appid": 5117550,
-    "name": "Fart Together"
+    "appid": 2097940,
+    "name": "Theatre of War: Rearmed"
   },
   {
-    "appid": 3751950,
-    "name": "Assassin's Creed Black Flag Resynced"
+    "appid": 2186680,
+    "name": "Warhammer 40,000: Rogue Trader"
   },
   {
-    "appid": 3669870,
-    "name": "CONTROL Resonant"
+    "appid": 5167550,
+    "name": "MAR: Millions Are Rising"
   },
   {
-    "appid": 5037200,
-    "name": "just volleyball"
+    "appid": 4078430,
+    "name": "STAR WARS: Galactic Racer™"
   },
   {
-    "appid": 2716830,
-    "name": "Don't Fret"
+    "appid": 3284200,
+    "name": "Muri: Wildwoods"
   },
   {
-    "appid": 4189120,
-    "name": "Debauchery & Magic"
-  },
-  {
-    "appid": 489830,
-    "name": "The Elder Scrolls V: Skyrim Special Edition"
-  },
-  {
-    "appid": 5335510,
-    "name": "Moon Sweepers"
-  },
-  {
-    "appid": 590830,
-    "name": "s&box"
-  },
-  {
-    "appid": 5575420,
-    "name": "Put Out The Sun"
-  },
-  {
-    "appid": 5165390,
-    "name": "HOOD"
-  },
-  {
-    "appid": 1364780,
-    "name": "Street Fighter™ 6"
-  },
-  {
-    "appid": 594650,
-    "name": "Hunt: Showdown 1896"
-  },
-  {
-    "appid": 686060,
-    "name": "Mewgenics"
-  },
-  {
-    "appid": 648800,
-    "name": "Raft"
-  },
-  {
-    "appid": 3764730,
-    "name": "Winter Resort Simulator 3"
-  },
-  {
-    "appid": 3883570,
-    "name": "Invokyr"
-  },
-  {
-    "appid": 322330,
-    "name": "Don't Starve Together"
-  },
-  {
-    "appid": 4253570,
-    "name": "Reshine"
-  },
-  {
-    "appid": 5467120,
-    "name": "GEARSMITH"
-  },
-  {
-    "appid": 1167630,
-    "name": "Teardown"
-  },
-  {
-    "appid": 3527290,
-    "name": "PEAK"
-  },
-  {
-    "appid": 1551360,
-    "name": "Forza Horizon 5"
-  },
-  {
-    "appid": 1903340,
-    "name": "Clair Obscur: Expedition 33"
-  },
-  {
-    "appid": 582010,
-    "name": "Monster Hunter: World"
-  },
-  {
-    "appid": 1284190,
-    "name": "The Planet Crafter"
-  },
-  {
-    "appid": 5099290,
-    "name": "Dub Night Live"
-  },
-  {
-    "appid": 2223980,
-    "name": "Nomad Drive"
-  },
-  {
-    "appid": 251570,
-    "name": "7 Days to Die"
-  },
-  {
-    "appid": 1643320,
-    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
-  },
-  {
-    "appid": 5264930,
-    "name": "Guixu Cultivation"
-  },
-  {
-    "appid": 2807960,
-    "name": "Battlefield™ 6"
-  },
-  {
-    "appid": 2799050,
-    "name": "Mourning Tide"
-  },
-  {
-    "appid": 2464530,
-    "name": "VOIN"
-  },
-  {
-    "appid": 2399420,
-    "name": "Le Mans Ultimate"
-  },
-  {
-    "appid": 391540,
-    "name": "Undertale"
-  },
-  {
-    "appid": 275850,
-    "name": "No Man's Sky"
-  },
-  {
-    "appid": 5458210,
-    "name": "How They Built the Pyramids"
-  },
-  {
-    "appid": 2133760,
-    "name": "Tiny Bookshop"
-  },
-  {
-    "appid": 3008130,
-    "name": "Dying Light: The Beast"
-  },
-  {
-    "appid": 2638890,
-    "name": "Onimusha: Way of the Sword"
-  },
-  {
-    "appid": 1371980,
-    "name": "No Rest for the Wicked"
-  },
-  {
-    "appid": 2155070,
-    "name": "Fate/EXTRA Record"
-  },
-  {
-    "appid": 1172710,
-    "name": "Dune: Awakening"
-  },
-  {
-    "appid": 1229490,
-    "name": "ULTRAKILL"
-  },
-  {
-    "appid": 268910,
-    "name": "Cuphead"
-  },
-  {
-    "appid": 1737870,
-    "name": "REKA"
-  },
-  {
-    "appid": 1326470,
-    "name": "Sons Of The Forest"
-  },
-  {
-    "appid": 602960,
-    "name": "Barotrauma"
-  },
-  {
-    "appid": 1812450,
-    "name": "Bellwright"
-  },
-  {
-    "appid": 255710,
-    "name": "Cities: Skylines"
-  },
-  {
-    "appid": 5618230,
-    "name": "SNOWBALLZ"
-  },
-  {
-    "appid": 4704690,
-    "name": "MECCHA CHAMELEON"
-  },
-  {
-    "appid": 3084700,
-    "name": "Whispers Of The Shadow"
-  },
-  {
-    "appid": 2904000,
-    "name": "The Spell Brigade"
-  },
-  {
-    "appid": 4260840,
-    "name": "STRANGER THAN HEAVEN"
-  },
-  {
-    "appid": 1449690,
-    "name": "The Walking Dead: The Telltale Definitive Series"
-  },
-  {
-    "appid": 270880,
-    "name": "American Truck Simulator"
-  },
-  {
-    "appid": 322170,
-    "name": "Geometry Dash"
-  },
-  {
-    "appid": 813780,
-    "name": "Age of Empires II: Definitive Edition"
-  },
-  {
-    "appid": 4954910,
-    "name": "Scam With Your Friends"
-  },
-  {
-    "appid": 883710,
-    "name": "Resident Evil 2"
-  },
-  {
-    "appid": 1671210,
-    "name": "DELTARUNE"
-  },
-  {
-    "appid": 2887580,
-    "name": "Active Matter"
-  },
-  {
-    "appid": 1588550,
-    "name": "Cairn"
-  },
-  {
-    "appid": 4653750,
-    "name": "The Brave Few"
-  },
-  {
-    "appid": 3271280,
-    "name": "Shroom and Gloom"
-  },
-  {
-    "appid": 1868140,
-    "name": "DAVE THE DIVER"
-  },
-  {
-    "appid": 3498670,
-    "name": "Drink the Ocean"
-  },
-  {
-    "appid": 3164500,
-    "name": "Schedule I"
-  },
-  {
-    "appid": 739630,
-    "name": "Phasmophobia"
-  },
-  {
-    "appid": 526870,
-    "name": "Satisfactory"
-  },
-  {
-    "appid": 4984400,
-    "name": "Towers of Babble"
-  },
-  {
-    "appid": 2531310,
-    "name": "The Last of Us™ Part II Remastered"
-  },
-  {
-    "appid": 4493130,
-    "name": "Ski-E-O! Ski Resort Tycoon"
-  },
-  {
-    "appid": 2116120,
-    "name": "Incursion Red River"
-  },
-  {
-    "appid": 5637240,
-    "name": "Basileia"
-  },
-  {
-    "appid": 2487190,
-    "name": "Main Sequence"
-  },
-  {
-    "appid": 5472080,
-    "name": "SHRED A BILLION"
-  },
-  {
-    "appid": 3812600,
-    "name": "ReStory: Chill Electronics Repairs"
-  },
-  {
-    "appid": 3992010,
-    "name": "Maximilian Spee"
-  },
-  {
-    "appid": 5037510,
-    "name": "Playrooms"
-  },
-  {
-    "appid": 2215430,
-    "name": "Ghost of Tsushima DIRECTOR'S CUT"
-  },
-  {
-    "appid": 3168560,
-    "name": "Dragon's Brew"
-  },
-  {
-    "appid": 1217060,
-    "name": "Gunfire Reborn"
-  },
-  {
-    "appid": 2828710,
-    "name": "Valor Mortis"
-  },
-  {
-    "appid": 1888930,
-    "name": "The Last of Us™ Part I"
-  },
-  {
-    "appid": 3124540,
-    "name": "Far Far West"
-  },
-  {
-    "appid": 409710,
-    "name": "BioShock: Legacy Edition"
-  },
-  {
-    "appid": 892970,
-    "name": "Valheim"
-  },
-  {
-    "appid": 2239670,
-    "name": "Glory To The Heroes™"
-  },
-  {
-    "appid": 4632780,
-    "name": "Red Life"
-  },
-  {
-    "appid": 4209920,
-    "name": "World Apart"
-  },
-  {
-    "appid": 4656000,
-    "name": "BOMBANANA!"
-  },
-  {
-    "appid": 3041230,
-    "name": "Windrose"
-  },
-  {
-    "appid": 4164330,
-    "name": "Oomi’s Nook"
-  },
-  {
-    "appid": 5460910,
-    "name": "Mayday Airways"
-  },
-  {
-    "appid": 1243830,
-    "name": "Overcooked! All You Can Eat"
-  },
-  {
-    "appid": 305620,
-    "name": "The Long Dark"
-  },
-  {
-    "appid": 2344520,
-    "name": "Diablo® IV"
-  },
-  {
-    "appid": 1384160,
-    "name": "GUILTY GEAR -STRIVE-"
-  },
-  {
-    "appid": 1363080,
-    "name": "Manor Lords"
-  },
-  {
-    "appid": 1282100,
-    "name": "REMNANT II®"
-  },
-  {
-    "appid": 5598620,
-    "name": "Line Up and Wait"
-  },
-  {
-    "appid": 2101960,
-    "name": "Cronos: The New Dawn"
-  },
-  {
-    "appid": 311210,
-    "name": "Call of Duty®: Black Ops III"
-  },
-  {
-    "appid": 393380,
-    "name": "Squad"
-  },
-  {
-    "appid": 5306540,
-    "name": "Groundwork Simulator"
-  },
-  {
-    "appid": 3285880,
-    "name": "MONOMOON"
-  },
-  {
-    "appid": 3418870,
-    "name": "Ninja Baseball League-Man: Bases Loaded"
-  },
-  {
-    "appid": 4542740,
-    "name": "Dinghai: The Ocean Pillar"
-  },
-  {
-    "appid": 588650,
-    "name": "Dead Cells"
-  },
-  {
-    "appid": 4459590,
-    "name": "Slotbound"
-  },
-  {
-    "appid": 2322010,
-    "name": "God of War Ragnarök"
-  },
-  {
-    "appid": 1874880,
-    "name": "Arma Reforger"
-  },
-  {
-    "appid": 4004820,
-    "name": "FreeStyle Football 2"
-  },
-  {
-    "appid": 2686570,
-    "name": "Waltz and Jam"
-  },
-  {
-    "appid": 1465360,
-    "name": "SnowRunner"
-  },
-  {
-    "appid": 632360,
-    "name": "Risk of Rain 2"
-  },
-  {
-    "appid": 1466860,
-    "name": "Age of Empires IV: Anniversary Edition"
-  },
-  {
-    "appid": 2353060,
-    "name": "Invincible VS"
-  },
-  {
-    "appid": 2638080,
-    "name": "Annihilated"
-  },
-  {
-    "appid": 513710,
-    "name": "SCUM"
-  },
-  {
-    "appid": 3971340,
-    "name": "Something is Wrong with the Library"
-  },
-  {
-    "appid": 1142710,
-    "name": "Total War: WARHAMMER III"
-  },
-  {
-    "appid": 262060,
-    "name": "Darkest Dungeon®"
-  },
-  {
-    "appid": 4264000,
-    "name": "Orion Blue"
-  },
-  {
-    "appid": 242760,
-    "name": "The Forest"
+    "appid": 2932450,
+    "name": "Airsoft Online"
   },
   {
     "appid": 5478190,
     "name": "DeCube"
   },
   {
+    "appid": 3058630,
+    "name": "Assetto Corsa EVO"
+  },
+  {
+    "appid": 1203620,
+    "name": "Enshrouded"
+  },
+  {
+    "appid": 284160,
+    "name": "BeamNG.drive"
+  },
+  {
+    "appid": 5507200,
+    "name": "Breeder Protocol"
+  },
+  {
+    "appid": 2333000,
+    "name": "Silver Pines"
+  },
+  {
+    "appid": 261550,
+    "name": "Mount & Blade II: Bannerlord"
+  },
+  {
+    "appid": 5589670,
+    "name": "Stuck On Me"
+  },
+  {
+    "appid": 8870,
+    "name": "BioShock Infinite: Legacy Edition"
+  },
+  {
+    "appid": 2183900,
+    "name": "Warhammer 40,000: Space Marine 2"
+  },
+  {
+    "appid": 4576490,
+    "name": "Casualties: Unknown"
+  },
+  {
+    "appid": 1659040,
+    "name": "HITMAN World of Assassination"
+  },
+  {
+    "appid": 2358720,
+    "name": "Black Myth: Wukong"
+  },
+  {
+    "appid": 1867240,
+    "name": "WARDOGS"
+  },
+  {
+    "appid": 5112150,
+    "name": "Steel Wolverines: Modern Armored Combat"
+  },
+  {
+    "appid": 553850,
+    "name": "HELLDIVERS™ 2"
+  },
+  {
+    "appid": 2249060,
+    "name": "Edenfall: Legacy of the First Wardens"
+  },
+  {
+    "appid": 2262630,
+    "name": "Wish Upon A Llama"
+  },
+  {
+    "appid": 394360,
+    "name": "Hearts of Iron IV"
+  },
+  {
+    "appid": 949230,
+    "name": "Cities: Skylines II"
+  },
+  {
+    "appid": 3357650,
+    "name": "PRAGMATA"
+  },
+  {
+    "appid": 221100,
+    "name": "DayZ"
+  },
+  {
+    "appid": 1209970,
+    "name": "Blind Descent"
+  },
+  {
+    "appid": 2958130,
+    "name": "Jurassic World Evolution 3"
+  },
+  {
+    "appid": 5117550,
+    "name": "Fart Together"
+  },
+  {
+    "appid": 376210,
+    "name": "The Isle"
+  },
+  {
+    "appid": 3241660,
+    "name": "R.E.P.O."
+  },
+  {
+    "appid": 5575420,
+    "name": "Put Out The Sun"
+  },
+  {
+    "appid": 990080,
+    "name": "Hogwarts Legacy"
+  },
+  {
+    "appid": 2057760,
+    "name": "Esoteric Ebb"
+  },
+  {
+    "appid": 5208540,
+    "name": "How to Hunt"
+  },
+  {
+    "appid": 2254990,
+    "name": "Permafrost"
+  },
+  {
+    "appid": 5175310,
+    "name": "Worst Class Ever"
+  },
+  {
+    "appid": 2453660,
+    "name": "Hoop Land"
+  },
+  {
+    "appid": 5527800,
+    "name": "No Asteroids"
+  },
+  {
+    "appid": 2835570,
+    "name": "Buckshot Roulette"
+  },
+  {
+    "appid": 4000,
+    "name": "Garry's Mod"
+  },
+  {
+    "appid": 5467120,
+    "name": "GEARSMITH"
+  },
+  {
+    "appid": 2716830,
+    "name": "Don't Fret"
+  },
+  {
+    "appid": 2987920,
+    "name": "FPV Military Kamikaze Drone Simulator"
+  },
+  {
+    "appid": 4530370,
+    "name": "Football Manager 27"
+  },
+  {
+    "appid": 4001890,
+    "name": "How to Fish"
+  },
+  {
+    "appid": 3751950,
+    "name": "Assassin's Creed Black Flag Resynced"
+  },
+  {
+    "appid": 5099290,
+    "name": "Dub Night Live"
+  },
+  {
+    "appid": 5037200,
+    "name": "just volleyball"
+  },
+  {
+    "appid": 2464530,
+    "name": "VOIN"
+  },
+  {
+    "appid": 5375740,
+    "name": "MOTHERSHIP: The Last Stand"
+  },
+  {
+    "appid": 1808500,
+    "name": "ARC Raiders"
+  },
+  {
+    "appid": 3669870,
+    "name": "CONTROL Resonant"
+  },
+  {
+    "appid": 594650,
+    "name": "Hunt: Showdown 1896"
+  },
+  {
+    "appid": 2868840,
+    "name": "Slay the Spire 2"
+  },
+  {
+    "appid": 3764730,
+    "name": "Winter Resort Simulator 3"
+  },
+  {
+    "appid": 3932890,
+    "name": "Escape from Tarkov"
+  },
+  {
+    "appid": 244210,
+    "name": "Assetto Corsa"
+  },
+  {
+    "appid": 12210,
+    "name": "Grand Theft Auto IV: The Complete Edition"
+  },
+  {
+    "appid": 5618230,
+    "name": "SNOWBALLZ"
+  },
+  {
+    "appid": 2300320,
+    "name": "Farming Simulator 25"
+  },
+  {
+    "appid": 294100,
+    "name": "RimWorld"
+  },
+  {
+    "appid": 3084700,
+    "name": "Whispers Of The Shadow"
+  },
+  {
+    "appid": 4200960,
+    "name": "Thief: The Dark Project Remastered"
+  },
+  {
+    "appid": 2963950,
+    "name": "Persona 4 Revival"
+  },
+  {
+    "appid": 5598620,
+    "name": "Line Up and Wait"
+  },
+  {
+    "appid": 2929250,
+    "name": "over the hill"
+  },
+  {
+    "appid": 1449690,
+    "name": "The Walking Dead: The Telltale Definitive Series"
+  },
+  {
+    "appid": 2001120,
+    "name": "Split Fiction"
+  },
+  {
+    "appid": 3008130,
+    "name": "Dying Light: The Beast"
+  },
+  {
+    "appid": 2133760,
+    "name": "Tiny Bookshop"
+  },
+  {
+    "appid": 3218230,
+    "name": "ArcheAge Chronicles"
+  },
+  {
+    "appid": 3498670,
+    "name": "Drink the Ocean"
+  },
+  {
+    "appid": 5335510,
+    "name": "Moon Sweepers"
+  },
+  {
+    "appid": 1167630,
+    "name": "Teardown"
+  },
+  {
+    "appid": 1364780,
+    "name": "Street Fighter™ 6"
+  },
+  {
+    "appid": 3219030,
+    "name": "Planet Zoo 2"
+  },
+  {
+    "appid": 590830,
+    "name": "s&box"
+  },
+  {
+    "appid": 3629430,
+    "name": "DREADMOOR"
+  },
+  {
+    "appid": 4984400,
+    "name": "Towers of Babble"
+  },
+  {
+    "appid": 1284190,
+    "name": "The Planet Crafter"
+  },
+  {
+    "appid": 2223980,
+    "name": "Nomad Drive"
+  },
+  {
+    "appid": 5165390,
+    "name": "HOOD"
+  },
+  {
+    "appid": 3271280,
+    "name": "Shroom and Gloom"
+  },
+  {
+    "appid": 1737870,
+    "name": "REKA"
+  },
+  {
+    "appid": 4189120,
+    "name": "Debauchery & Magic"
+  },
+  {
+    "appid": 3883570,
+    "name": "Invokyr"
+  },
+  {
+    "appid": 4253570,
+    "name": "Reshine"
+  },
+  {
+    "appid": 4504970,
+    "name": "AetherCycle"
+  },
+  {
+    "appid": 5637240,
+    "name": "Basileia"
+  },
+  {
+    "appid": 3681610,
+    "name": "DRAGON QUEST MONSTERS: The Withered World"
+  },
+  {
+    "appid": 648800,
+    "name": "Raft"
+  },
+  {
+    "appid": 1812450,
+    "name": "Bellwright"
+  },
+  {
+    "appid": 322330,
+    "name": "Don't Starve Together"
+  },
+  {
+    "appid": 4260840,
+    "name": "STRANGER THAN HEAVEN"
+  },
+  {
+    "appid": 3992010,
+    "name": "Maximilian Spee"
+  },
+  {
+    "appid": 2799050,
+    "name": "Mourning Tide"
+  },
+  {
+    "appid": 2155070,
+    "name": "Fate/EXTRA Record"
+  },
+  {
+    "appid": 489830,
+    "name": "The Elder Scrolls V: Skyrim Special Edition"
+  },
+  {
+    "appid": 5458210,
+    "name": "How They Built the Pyramids"
+  },
+  {
+    "appid": 2399420,
+    "name": "Le Mans Ultimate"
+  },
+  {
+    "appid": 2807960,
+    "name": "Battlefield™ 6"
+  },
+  {
+    "appid": 3875750,
+    "name": "Dumpster Diving Simulator"
+  },
+  {
+    "appid": 1903340,
+    "name": "Clair Obscur: Expedition 33"
+  },
+  {
+    "appid": 1551360,
+    "name": "Forza Horizon 5"
+  },
+  {
+    "appid": 5264930,
+    "name": "Guixu Cultivation"
+  },
+  {
+    "appid": 409710,
+    "name": "BioShock: Legacy Edition"
+  },
+  {
+    "appid": 391540,
+    "name": "Undertale"
+  },
+  {
+    "appid": 1217060,
+    "name": "Gunfire Reborn"
+  },
+  {
+    "appid": 251570,
+    "name": "7 Days to Die"
+  },
+  {
+    "appid": 4632780,
+    "name": "Red Life"
+  },
+  {
+    "appid": 4164330,
+    "name": "Oomi’s Nook"
+  },
+  {
+    "appid": 4954910,
+    "name": "Scam With Your Friends"
+  },
+  {
+    "appid": 1588550,
+    "name": "Cairn"
+  },
+  {
+    "appid": 275850,
+    "name": "No Man's Sky"
+  },
+  {
+    "appid": 3527290,
+    "name": "PEAK"
+  },
+  {
+    "appid": 582010,
+    "name": "Monster Hunter: World"
+  },
+  {
+    "appid": 5037510,
+    "name": "Playrooms"
+  },
+  {
+    "appid": 3168560,
+    "name": "Dragon's Brew"
+  },
+  {
+    "appid": 2638890,
+    "name": "Onimusha: Way of the Sword"
+  },
+  {
+    "appid": 1671210,
+    "name": "DELTARUNE"
+  },
+  {
+    "appid": 268910,
+    "name": "Cuphead"
+  },
+  {
+    "appid": 4493130,
+    "name": "Ski-E-O! Ski Resort Tycoon"
+  },
+  {
+    "appid": 2487190,
+    "name": "Main Sequence"
+  },
+  {
+    "appid": 1371980,
+    "name": "No Rest for the Wicked"
+  },
+  {
+    "appid": 1868140,
+    "name": "DAVE THE DIVER"
+  },
+  {
+    "appid": 1643320,
+    "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl"
+  },
+  {
+    "appid": 1229490,
+    "name": "ULTRAKILL"
+  },
+  {
+    "appid": 4704690,
+    "name": "MECCHA CHAMELEON"
+  },
+  {
+    "appid": 813780,
+    "name": "Age of Empires II: Definitive Edition"
+  },
+  {
+    "appid": 4653750,
+    "name": "The Brave Few"
+  },
+  {
+    "appid": 1282100,
+    "name": "REMNANT II®"
+  },
+  {
+    "appid": 3971340,
+    "name": "Something is Wrong with the Library"
+  },
+  {
+    "appid": 2353060,
+    "name": "Invincible VS"
+  },
+  {
+    "appid": 1326470,
+    "name": "Sons Of The Forest"
+  },
+  {
     "appid": 5603340,
     "name": "Pawn Shop Tycoon"
   },
   {
-    "appid": 2124120,
-    "name": "SULFUR"
+    "appid": 4656000,
+    "name": "BOMBANANA!"
   },
   {
-    "appid": 4009490,
-    "name": "Arctic Drive"
+    "appid": 2116120,
+    "name": "Incursion Red River"
   },
   {
-    "appid": 5239830,
-    "name": "Zombie Apocalypse Together"
+    "appid": 2887580,
+    "name": "Active Matter"
   },
   {
-    "appid": 753640,
-    "name": "Outer Wilds"
+    "appid": 322170,
+    "name": "Geometry Dash"
+  },
+  {
+    "appid": 883710,
+    "name": "Resident Evil 2"
+  },
+  {
+    "appid": 4415050,
+    "name": "The Tram"
+  },
+  {
+    "appid": 270880,
+    "name": "American Truck Simulator"
+  },
+  {
+    "appid": 1151340,
+    "name": "Fallout 76"
+  },
+  {
+    "appid": 686060,
+    "name": "Mewgenics"
+  },
+  {
+    "appid": 2947440,
+    "name": "SILENT HILL f"
+  },
+  {
+    "appid": 1384160,
+    "name": "GUILTY GEAR -STRIVE-"
+  },
+  {
+    "appid": 3164500,
+    "name": "Schedule I"
+  },
+  {
+    "appid": 255710,
+    "name": "Cities: Skylines"
   },
   {
     "appid": 1615290,
     "name": "Ravenous Devils"
   },
   {
-    "appid": 774361,
-    "name": "Blasphemous"
+    "appid": 2239670,
+    "name": "Glory To The Heroes™"
   },
   {
-    "appid": 2075800,
-    "name": "STAR WARS Zero Company™"
+    "appid": 3124540,
+    "name": "Far Far West"
   },
   {
-    "appid": 1621690,
-    "name": "Core Keeper"
-  },
-  {
-    "appid": 636480,
-    "name": "Ravenfield"
-  },
-  {
-    "appid": 5376840,
-    "name": "Alt Video - Personal Retro Video Store"
-  },
-  {
-    "appid": 3509380,
-    "name": "GrimKeep"
-  },
-  {
-    "appid": 1343070,
-    "name": "Call to Arms: Panzer Elite"
-  },
-  {
-    "appid": 1238840,
-    "name": "Battlefield™ 1"
-  },
-  {
-    "appid": 289070,
-    "name": "Sid Meier’s Civilization® VI"
+    "appid": 1172710,
+    "name": "Dune: Awakening"
   },
   {
     "appid": 5207980,
     "name": "OUTLIER"
   },
   {
-    "appid": 3218350,
-    "name": "Melvor Idle 2: A RuneScape Adventure"
-  },
-  {
-    "appid": 536270,
-    "name": "Ancestors: The Humankind Odyssey"
-  },
-  {
     "appid": 5545430,
     "name": "Borderfall"
+  },
+  {
+    "appid": 5472080,
+    "name": "SHRED A BILLION"
+  },
+  {
+    "appid": 1343070,
+    "name": "Call to Arms: Panzer Elite"
+  },
+  {
+    "appid": 4209920,
+    "name": "World Apart"
+  },
+  {
+    "appid": 739630,
+    "name": "Phasmophobia"
   },
   {
     "appid": 1150530,
     "name": "Wizard with a Gun"
   },
   {
-    "appid": 2605790,
-    "name": "Deep Rock Galactic: Rogue Core"
+    "appid": 536270,
+    "name": "Ancestors: The Humankind Odyssey"
   },
   {
-    "appid": 1313140,
-    "name": "Cult of the Lamb"
+    "appid": 5376840,
+    "name": "Alt Video - Personal Retro Video Store"
   },
   {
-    "appid": 5266240,
-    "name": "Potato Please"
-  },
-  {
-    "appid": 1737110,
-    "name": "Endeavor: Rite of Passage"
+    "appid": 2828710,
+    "name": "Valor Mortis"
   },
   {
     "appid": 3065030,
     "name": "The Caribou Trail"
   },
   {
-    "appid": 2849750,
-    "name": "KILLDOZER SIMULATOR"
-  },
-  {
-    "appid": 1211600,
-    "name": "ZED ZONE"
-  },
-  {
-    "appid": 3164960,
-    "name": "Hold The Mine"
-  },
-  {
-    "appid": 1237970,
-    "name": "Titanfall® 2"
-  },
-  {
-    "appid": 374320,
-    "name": "DARK SOULS™ III"
-  },
-  {
     "appid": 409720,
     "name": "BioShock 2: Legacy Edition"
   },
   {
-    "appid": 4461460,
-    "name": "Fantasy Blacksmith Simulator"
+    "appid": 636480,
+    "name": "Ravenfield"
   },
   {
-    "appid": 4416300,
-    "name": "Yu-Gi-Oh! TAG FORCE GX"
+    "appid": 5460910,
+    "name": "Mayday Airways"
+  },
+  {
+    "appid": 526870,
+    "name": "Satisfactory"
   },
   {
     "appid": 2059530,
     "name": "Dawn of Defiance"
   },
   {
-    "appid": 1260320,
-    "name": "Party Animals"
+    "appid": 3812600,
+    "name": "ReStory: Chill Electronics Repairs"
   },
   {
-    "appid": 427520,
-    "name": "Factorio"
-  },
-  {
-    "appid": 1798230,
-    "name": "ATMOSFAR"
-  },
-  {
-    "appid": 2523770,
-    "name": "The Lord of the Rings: War in the North™ - Legacy Edition"
+    "appid": 2531310,
+    "name": "The Last of Us™ Part II Remastered"
   },
   {
     "appid": 4842990,
     "name": "Barnburners"
   },
   {
-    "appid": 613100,
-    "name": "House Flipper"
-  },
-  {
     "appid": 4234680,
     "name": "Nanjing Massacre: John Rabe's Diary"
   },
   {
-    "appid": 2661300,
-    "name": "Grounded 2"
+    "appid": 2904000,
+    "name": "The Spell Brigade"
   },
   {
-    "appid": 3437190,
-    "name": "Always With You"
+    "appid": 5076320,
+    "name": "Carpet Daddy"
   },
   {
-    "appid": 814380,
-    "name": "Sekiro™: Shadows Die Twice - GOTY Edition"
+    "appid": 3285880,
+    "name": "MONOMOON"
   },
   {
-    "appid": 1232580,
-    "name": "Knock on the Coffin Lid"
+    "appid": 3164960,
+    "name": "Hold The Mine"
   },
   {
-    "appid": 1446780,
-    "name": "MONSTER HUNTER RISE"
+    "appid": 2523770,
+    "name": "The Lord of the Rings: War in the North™ - Legacy Edition"
   },
   {
-    "appid": 2524850,
-    "name": "Denshattack!"
+    "appid": 1888930,
+    "name": "The Last of Us™ Part I"
   },
   {
-    "appid": 1092790,
-    "name": "Inscryption"
+    "appid": 5306540,
+    "name": "Groundwork Simulator"
   },
   {
-    "appid": 1593500,
-    "name": "God of War"
-  },
-  {
-    "appid": 3404260,
-    "name": "Dead as Disco"
-  },
-  {
-    "appid": 1222140,
-    "name": "Detroit: Become Human"
+    "appid": 2638080,
+    "name": "Annihilated"
   },
   {
     "appid": 5568300,
@@ -1396,136 +1176,96 @@
     "name": "SUPERPANEL"
   },
   {
-    "appid": 4672030,
-    "name": "Malignus"
+    "appid": 602960,
+    "name": "Barotrauma"
   },
   {
-    "appid": 787480,
-    "name": "Phoenix Wright: Ace Attorney Trilogy"
+    "appid": 3418870,
+    "name": "Ninja Baseball League-Man: Bases Loaded"
   },
   {
-    "appid": 3933180,
-    "name": "Torii: Beyond The Gates"
+    "appid": 2524850,
+    "name": "Denshattack!"
   },
   {
-    "appid": 1942280,
-    "name": "Brotato"
+    "appid": 2215430,
+    "name": "Ghost of Tsushima DIRECTOR'S CUT"
   },
   {
-    "appid": 5200620,
-    "name": "Dungeonbound"
+    "appid": 4459590,
+    "name": "Slotbound"
   },
   {
-    "appid": 2186990,
-    "name": "Fatekeeper"
+    "appid": 1621690,
+    "name": "Core Keeper"
   },
   {
-    "appid": 3065870,
-    "name": "Varthos - Heir to the Throne"
+    "appid": 4551060,
+    "name": "Salt and Soil: A Frontier Family Sim"
   },
   {
-    "appid": 5378110,
-    "name": "One More Lawn"
+    "appid": 5239830,
+    "name": "Zombie Apocalypse Together"
   },
   {
-    "appid": 3756010,
-    "name": "SUPER BOMBERMAN COLLECTION"
+    "appid": 4004820,
+    "name": "FreeStyle Football 2"
   },
   {
-    "appid": 4108000,
-    "name": "Machine Party"
-  },
-  {
-    "appid": 4990940,
-    "name": "PC Store Together"
+    "appid": 3218350,
+    "name": "Melvor Idle 2: A RuneScape Adventure"
   },
   {
     "appid": 7670,
     "name": "BioShock™ (2007)"
   },
   {
-    "appid": 3949040,
-    "name": "RV There Yet?"
+    "appid": 4672030,
+    "name": "Malignus"
   },
   {
-    "appid": 728880,
-    "name": "Overcooked! 2"
+    "appid": 4009490,
+    "name": "Arctic Drive"
   },
   {
-    "appid": 1401590,
-    "name": "Disney Dreamlight Valley"
-  },
-  {
-    "appid": 1190970,
-    "name": "House Flipper 2"
-  },
-  {
-    "appid": 4356430,
-    "name": "NBA 2K27"
-  },
-  {
-    "appid": 2129530,
-    "name": "REANIMAL"
-  },
-  {
-    "appid": 418370,
-    "name": "Resident Evil 7 Biohazard"
-  },
-  {
-    "appid": 1963680,
-    "name": "GUNDAM ROGUE ORBIT"
-  },
-  {
-    "appid": 5228920,
-    "name": "Brick by Brick: Tidy Up the Small Town!"
-  },
-  {
-    "appid": 4312190,
-    "name": "CRACK"
-  },
-  {
-    "appid": 3059520,
-    "name": "F1® 25"
-  },
-  {
-    "appid": 433340,
-    "name": "Slime Rancher"
-  },
-  {
-    "appid": 377160,
-    "name": "Fallout 4"
+    "appid": 2344520,
+    "name": "Diablo® IV"
   },
   {
     "appid": 5364070,
     "name": "Hell Control"
   },
   {
-    "appid": 2378900,
-    "name": "The Coffin of Andy and Leyley"
+    "appid": 2686570,
+    "name": "Waltz and Jam"
   },
   {
-    "appid": 3347910,
-    "name": "Rat Game"
+    "appid": 5266240,
+    "name": "Potato Please"
   },
   {
-    "appid": 1259420,
-    "name": "Days Gone"
+    "appid": 2124120,
+    "name": "SULFUR"
   },
   {
-    "appid": 4522480,
-    "name": "Slime Slayer: Endless Loot"
+    "appid": 1211600,
+    "name": "ZED ZONE"
+  },
+  {
+    "appid": 3437190,
+    "name": "Always With You"
   },
   {
     "appid": 4494800,
     "name": "Void Rhythm"
   },
   {
-    "appid": 3159330,
-    "name": "Assassin’s Creed Shadows"
+    "appid": 1737110,
+    "name": "Endeavor: Rite of Passage"
   },
   {
-    "appid": 281990,
-    "name": "Stellaris"
+    "appid": 4522480,
+    "name": "Slime Slayer: Endless Loot"
   },
   {
     "appid": 4730210,
@@ -1536,404 +1276,352 @@
     "name": "Match! The 12 CZ Wars"
   },
   {
-    "appid": 3105440,
-    "name": "Heroes of Might and Magic: Olden Era"
+    "appid": 4264000,
+    "name": "Orion Blue"
   },
   {
-    "appid": 812140,
-    "name": "Assassin's Creed® Odyssey"
+    "appid": 3509380,
+    "name": "GrimKeep"
   },
   {
-    "appid": 1426870,
-    "name": "Dune Mechanic : Survive The Steampunk Era"
+    "appid": 892970,
+    "name": "Valheim"
   },
   {
-    "appid": 4231210,
-    "name": "Inn Over Your Head"
+    "appid": 2322010,
+    "name": "God of War Ragnarök"
   },
   {
-    "appid": 400750,
-    "name": "Call to Arms - Gates of Hell: Ostfront"
+    "appid": 1092790,
+    "name": "Inscryption"
   },
   {
-    "appid": 3280350,
-    "name": "DEATH STRANDING 2: ON THE BEACH"
+    "appid": 513710,
+    "name": "SCUM"
   },
   {
-    "appid": 286690,
-    "name": "METRO 2033 Redux"
+    "appid": 753640,
+    "name": "Outer Wilds"
   },
   {
-    "appid": 2054970,
-    "name": "Dragon's Dogma 2"
-  },
-  {
-    "appid": 3010850,
-    "name": "Gears of War: E-Day"
-  },
-  {
-    "appid": 1663850,
-    "name": "REPLACED"
-  },
-  {
-    "appid": 568220,
-    "name": "Lobotomy Corporation | Monster Management Simulation"
-  },
-  {
-    "appid": 2479810,
-    "name": "Gray Zone Warfare"
-  },
-  {
-    "appid": 4570720,
-    "name": "DragonSword : Awakening"
-  },
-  {
-    "appid": 3180070,
-    "name": "No, I'm not a Human"
-  },
-  {
-    "appid": 2379780,
-    "name": "Balatro"
-  },
-  {
-    "appid": 1324780,
-    "name": "Easy Red 2"
+    "appid": 311210,
+    "name": "Call of Duty®: Black Ops III"
   },
   {
     "appid": 3499550,
     "name": "Mai: Child of Ages"
   },
   {
-    "appid": 448510,
-    "name": "Overcooked"
+    "appid": 1466860,
+    "name": "Age of Empires IV: Anniversary Edition"
   },
   {
-    "appid": 1783560,
-    "name": "The Last Caretaker"
+    "appid": 242760,
+    "name": "The Forest"
   },
   {
-    "appid": 960090,
-    "name": "Bloons TD 6"
+    "appid": 4542740,
+    "name": "Dinghai: The Ocean Pillar"
   },
   {
-    "appid": 5189950,
-    "name": "Winx Club - Moonlight Quest"
+    "appid": 3041230,
+    "name": "Windrose"
   },
   {
-    "appid": 1466060,
-    "name": "Tainted Grail: The Fall of Avalon"
+    "appid": 1798230,
+    "name": "ATMOSFAR"
   },
   {
-    "appid": 2411200,
-    "name": "Underkeep"
+    "appid": 632360,
+    "name": "Risk of Rain 2"
   },
   {
-    "appid": 5170690,
-    "name": "Techfront"
+    "appid": 393380,
+    "name": "Squad"
   },
   {
-    "appid": 312520,
-    "name": "Rain World"
+    "appid": 1963680,
+    "name": "GUNDAM ROGUE ORBIT"
   },
   {
-    "appid": 3749760,
-    "name": "Sushi On Wheels"
+    "appid": 1874880,
+    "name": "Arma Reforger"
   },
   {
-    "appid": 1636440,
-    "name": "SILENT HILL: Townfall"
+    "appid": 305620,
+    "name": "The Long Dark"
   },
   {
-    "appid": 2753900,
-    "name": "The King is Watching"
+    "appid": 2075800,
+    "name": "STAR WARS Zero Company™"
   },
   {
-    "appid": 1790600,
-    "name": "DRAGON BALL: Sparking! ZERO"
+    "appid": 588650,
+    "name": "Dead Cells"
+  },
+  {
+    "appid": 787480,
+    "name": "Phoenix Wright: Ace Attorney Trilogy"
+  },
+  {
+    "appid": 4108000,
+    "name": "Machine Party"
+  },
+  {
+    "appid": 1363080,
+    "name": "Manor Lords"
   },
   {
     "appid": 3616260,
     "name": "MAZEBOUND: Hunt, Gather, Run!"
   },
   {
-    "appid": 1687950,
-    "name": "Persona 5 Royal"
-  },
-  {
-    "appid": 307780,
-    "name": "Mortal Kombat X"
-  },
-  {
     "appid": 4943260,
     "name": "Tin Coffins"
   },
   {
-    "appid": 3539440,
-    "name": "Metal Garden"
+    "appid": 2753900,
+    "name": "The King is Watching"
   },
   {
-    "appid": 4659620,
-    "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil"
+    "appid": 1465360,
+    "name": "SnowRunner"
   },
   {
-    "appid": 2537590,
-    "name": "Microsoft Flight Simulator 2024"
+    "appid": 3933180,
+    "name": "Torii: Beyond The Gates"
   },
   {
-    "appid": 1297900,
-    "name": "Gothic 1 Remake"
+    "appid": 1142710,
+    "name": "Total War: WARHAMMER III"
   },
   {
-    "appid": 4231820,
-    "name": "Castlevania: Belmont's Curse"
+    "appid": 1260320,
+    "name": "Party Animals"
   },
   {
     "appid": 938970,
     "name": "IRON RAIL GIRLS : Last Train Draisine"
   },
   {
-    "appid": 2710920,
-    "name": "Aeterna Lucis"
+    "appid": 2849750,
+    "name": "KILLDOZER SIMULATOR"
   },
   {
-    "appid": 3493540,
-    "name": "Transport Fever 3"
+    "appid": 4356430,
+    "name": "NBA 2K27"
   },
   {
-    "appid": 4352900,
-    "name": "Tiny Fortress"
+    "appid": 4231210,
+    "name": "Inn Over Your Head"
   },
   {
-    "appid": 1574820,
-    "name": "Until Then"
+    "appid": 4312190,
+    "name": "CRACK"
   },
   {
-    "appid": 2432860,
-    "name": "MENACE"
+    "appid": 3159330,
+    "name": "Assassin’s Creed Shadows"
   },
   {
-    "appid": 570940,
-    "name": "DARK SOULS™: REMASTERED"
+    "appid": 3347910,
+    "name": "Rat Game"
   },
   {
-    "appid": 2402680,
-    "name": "Dimraeth"
+    "appid": 3539440,
+    "name": "Metal Garden"
   },
   {
-    "appid": 701160,
-    "name": "Kingdom Two Crowns"
+    "appid": 1243830,
+    "name": "Overcooked! All You Can Eat"
   },
   {
-    "appid": 1488490,
-    "name": "Nivalis Nights"
+    "appid": 448510,
+    "name": "Overcooked"
   },
   {
-    "appid": 2909400,
-    "name": "FINAL FANTASY VII REBIRTH"
+    "appid": 1238840,
+    "name": "Battlefield™ 1"
   },
   {
-    "appid": 3891160,
-    "name": "CRYMELIGHT"
+    "appid": 289070,
+    "name": "Sid Meier’s Civilization® VI"
   },
   {
-    "appid": 223470,
-    "name": "POSTAL 2"
+    "appid": 1237970,
+    "name": "Titanfall® 2"
   },
   {
-    "appid": 208650,
-    "name": "Batman™: Arkham Knight"
-  },
-  {
-    "appid": 784150,
-    "name": "Workers & Resources: Soviet Republic"
-  },
-  {
-    "appid": 1206560,
-    "name": "WorldBox - God Simulator"
-  },
-  {
-    "appid": 505460,
-    "name": "Foxhole"
-  },
-  {
-    "appid": 1332010,
-    "name": "Stray"
-  },
-  {
-    "appid": 4164790,
-    "name": "Survival Log"
-  },
-  {
-    "appid": 1931770,
-    "name": "Chants of Sennaar"
+    "appid": 4990940,
+    "name": "PC Store Together"
   },
   {
     "appid": 4898730,
     "name": "General Jeon"
   },
   {
-    "appid": 1129580,
-    "name": "Medieval Dynasty"
+    "appid": 1232580,
+    "name": "Knock on the Coffin Lid"
+  },
+  {
+    "appid": 2605790,
+    "name": "Deep Rock Galactic: Rogue Core"
+  },
+  {
+    "appid": 812140,
+    "name": "Assassin's Creed® Odyssey"
   },
   {
     "appid": 4466080,
     "name": "Lambda Neros R"
   },
   {
-    "appid": 945360,
-    "name": "Among Us"
+    "appid": 1426870,
+    "name": "Dune Mechanic : Survive The Steampunk Era"
   },
   {
-    "appid": 940230,
-    "name": "Geoplanetical"
+    "appid": 5228920,
+    "name": "Brick by Brick: Tidy Up the Small Town!"
   },
   {
-    "appid": 1229240,
-    "name": "Chained Echoes"
+    "appid": 4659620,
+    "name": "Touhou Koumakyou: New Classic - the Embodiment of Scarlet Devil"
   },
   {
-    "appid": 107410,
-    "name": "Arma 3"
+    "appid": 3949040,
+    "name": "RV There Yet?"
+  },
+  {
+    "appid": 3065870,
+    "name": "Varthos - Heir to the Throne"
+  },
+  {
+    "appid": 613100,
+    "name": "House Flipper"
   },
   {
     "appid": 1386780,
     "name": "City of Gangsters"
   },
   {
-    "appid": 1133870,
-    "name": "Space Engineers 2"
+    "appid": 1313140,
+    "name": "Cult of the Lamb"
   },
   {
     "appid": 4922070,
     "name": "No Such Person"
   },
   {
-    "appid": 2221490,
-    "name": "Tom Clancy’s The Division® 2"
+    "appid": 1229240,
+    "name": "Chained Echoes"
   },
   {
-    "appid": 1149460,
-    "name": "ICARUS"
+    "appid": 2101960,
+    "name": "Cronos: The New Dawn"
   },
   {
-    "appid": 815370,
-    "name": "Green Hell"
+    "appid": 262060,
+    "name": "Darkest Dungeon®"
   },
   {
-    "appid": 2584270,
-    "name": "Mortal Shell II"
+    "appid": 2129530,
+    "name": "REANIMAL"
   },
   {
-    "appid": 699130,
-    "name": "World War Z"
+    "appid": 814380,
+    "name": "Sekiro™: Shadows Die Twice - GOTY Edition"
   },
   {
-    "appid": 4462830,
-    "name": "One Billion Ducks"
+    "appid": 1663850,
+    "name": "REPLACED"
   },
   {
-    "appid": 2840770,
-    "name": "Avatar: Frontiers of Pandora™"
+    "appid": 4352900,
+    "name": "Tiny Fortress"
   },
   {
-    "appid": 2763470,
-    "name": "Kill The Clock"
+    "appid": 2186990,
+    "name": "Fatekeeper"
   },
   {
-    "appid": 2688950,
-    "name": "Planet Coaster 2"
+    "appid": 5378110,
+    "name": "One More Lawn"
   },
   {
-    "appid": 3432860,
-    "name": "Psycho-Sleuth"
+    "appid": 1401590,
+    "name": "Disney Dreamlight Valley"
   },
   {
-    "appid": 2239710,
-    "name": "Into the Dead: Our Darkest Days"
+    "appid": 427520,
+    "name": "Factorio"
+  },
+  {
+    "appid": 2661300,
+    "name": "Grounded 2"
+  },
+  {
+    "appid": 1297900,
+    "name": "Gothic 1 Remake"
   },
   {
     "appid": 5046870,
     "name": "Path of Broken Builds"
   },
   {
-    "appid": 1971870,
-    "name": "Mortal Kombat 1"
+    "appid": 4461460,
+    "name": "Fantasy Blacksmith Simulator"
   },
   {
-    "appid": 1501750,
-    "name": "Lords of the Fallen"
+    "appid": 1222140,
+    "name": "Detroit: Become Human"
   },
   {
-    "appid": 703080,
-    "name": "Planet Zoo"
+    "appid": 5200620,
+    "name": "Dungeonbound"
   },
   {
-    "appid": 457140,
-    "name": "Oxygen Not Included"
-  },
-  {
-    "appid": 2161700,
-    "name": "Persona 3 Reload"
-  },
-  {
-    "appid": 1657630,
-    "name": "Slime Rancher 2"
-  },
-  {
-    "appid": 1215940,
-    "name": "Forever Ago"
-  },
-  {
-    "appid": 2484890,
-    "name": "Deeper Still"
+    "appid": 3749760,
+    "name": "Sushi On Wheels"
   },
   {
     "appid": 4167640,
     "name": "Horde of Distraction"
   },
   {
-    "appid": 5211690,
-    "name": "Ghillie Wars"
+    "appid": 374320,
+    "name": "DARK SOULS™ III"
+  },
+  {
+    "appid": 1593500,
+    "name": "God of War"
+  },
+  {
+    "appid": 728880,
+    "name": "Overcooked! 2"
+  },
+  {
+    "appid": 3059520,
+    "name": "F1® 25"
   },
   {
     "appid": 1096530,
     "name": "Solasta: Crown of the Magister"
   },
   {
-    "appid": 1817070,
-    "name": "Marvel’s Spider-Man Remastered"
+    "appid": 1942280,
+    "name": "Brotato"
   },
   {
-    "appid": 3020510,
-    "name": "Heroes' Vow: Three Kingdoms"
+    "appid": 281990,
+    "name": "Stellaris"
   },
   {
-    "appid": 2495100,
-    "name": "Hello Kitty Island Adventure"
+    "appid": 1931770,
+    "name": "Chants of Sennaar"
   },
   {
-    "appid": 1876890,
-    "name": "Wandering Sword"
-  },
-  {
-    "appid": 1677110,
-    "name": "Lightyear Frontier"
-  },
-  {
-    "appid": 5133900,
-    "name": "Can 'Em All"
-  },
-  {
-    "appid": 2567870,
-    "name": "Chained Together"
-  },
-  {
-    "appid": 1169040,
-    "name": "Necesse"
-  },
-  {
-    "appid": 690830,
-    "name": "Foundation"
+    "appid": 1190970,
+    "name": "House Flipper 2"
   },
   {
     "appid": 5467360,
@@ -1944,700 +1632,560 @@
     "name": "Night Lab"
   },
   {
-    "appid": 2537270,
-    "name": "4:AM"
+    "appid": 568220,
+    "name": "Lobotomy Corporation | Monster Management Simulation"
   },
   {
-    "appid": 3875750,
-    "name": "Dumpster Diving Simulator"
+    "appid": 5189950,
+    "name": "Winx Club - Moonlight Quest"
   },
   {
-    "appid": 881020,
-    "name": "Granblue Fantasy: Relink"
+    "appid": 4462830,
+    "name": "One Billion Ducks"
   },
   {
-    "appid": 976730,
-    "name": "Halo: The Master Chief Collection"
+    "appid": 3891160,
+    "name": "CRYMELIGHT"
   },
   {
-    "appid": 977950,
-    "name": "A Dance of Fire and Ice"
+    "appid": 3180070,
+    "name": "No, I'm not a Human"
   },
   {
-    "appid": 2646460,
-    "name": "Soulmask"
+    "appid": 1501750,
+    "name": "Lords of the Fallen"
   },
   {
-    "appid": 346010,
-    "name": "Besiege"
+    "appid": 4570720,
+    "name": "DragonSword : Awakening"
   },
   {
-    "appid": 32370,
-    "name": "STAR WARS™ Knights of the Old Republic™"
-  },
-  {
-    "appid": 3892270,
-    "name": "Gamble With Your Friends"
-  },
-  {
-    "appid": 1966720,
-    "name": "Lethal Company"
+    "appid": 505460,
+    "name": "Foxhole"
   },
   {
     "appid": 5406740,
     "name": "Corner Cutters"
   },
   {
-    "appid": 1857950,
-    "name": "VEIN"
+    "appid": 286690,
+    "name": "METRO 2033 Redux"
   },
   {
-    "appid": 2950790,
-    "name": "IRON NEST: Heavy Turret Simulator"
+    "appid": 346010,
+    "name": "Besiege"
   },
   {
-    "appid": 5006320,
-    "name": "A-Train 9 PRIME LINE"
+    "appid": 1687950,
+    "name": "Persona 5 Royal"
   },
   {
-    "appid": 5168960,
-    "name": "Aldmark Calls for Aid"
+    "appid": 1446780,
+    "name": "MONSTER HUNTER RISE"
   },
   {
-    "appid": 2114740,
-    "name": "Blasphemous 2"
+    "appid": 1215940,
+    "name": "Forever Ago"
   },
   {
-    "appid": 1256670,
-    "name": "Library Of Ruina"
+    "appid": 433340,
+    "name": "Slime Rancher"
   },
   {
-    "appid": 2886090,
-    "name": "Novice Dungeon Master"
+    "appid": 2763470,
+    "name": "Kill The Clock"
   },
   {
-    "appid": 5355460,
-    "name": "That Damn Grass"
+    "appid": 2411200,
+    "name": "Underkeep"
   },
   {
-    "appid": 1462040,
-    "name": "FINAL FANTASY VII REMAKE INTERGRADE"
+    "appid": 1790600,
+    "name": "DRAGON BALL: Sparking! ZERO"
   },
   {
-    "appid": 427410,
-    "name": "Abiotic Factor"
+    "appid": 4164790,
+    "name": "Survival Log"
+  },
+  {
+    "appid": 32370,
+    "name": "STAR WARS™ Knights of the Old Republic™"
+  },
+  {
+    "appid": 3404260,
+    "name": "Dead as Disco"
+  },
+  {
+    "appid": 400750,
+    "name": "Call to Arms - Gates of Hell: Ostfront"
+  },
+  {
+    "appid": 3105440,
+    "name": "Heroes of Might and Magic: Olden Era"
   },
   {
     "appid": 4651960,
     "name": "Quest Quest"
   },
   {
-    "appid": 805550,
-    "name": "Assetto Corsa Competizione"
+    "appid": 418370,
+    "name": "Resident Evil 7 Biohazard"
   },
   {
-    "appid": 1627720,
-    "name": "Lies of P"
+    "appid": 4893850,
+    "name": "The Serena Villa Files"
   },
   {
-    "appid": 477160,
-    "name": "Human Fall Flat"
-  },
-  {
-    "appid": 1040200,
-    "name": "Crime Scene Cleaner"
-  },
-  {
-    "appid": 1562430,
-    "name": "DREDGE"
-  },
-  {
-    "appid": 233860,
-    "name": "Kenshi"
-  },
-  {
-    "appid": 1172620,
-    "name": "Sea of Thieves: 2026 Edition"
-  },
-  {
-    "appid": 2320980,
-    "name": "Loftia"
-  },
-  {
-    "appid": 10,
-    "name": "Counter-Strike"
+    "appid": 2379780,
+    "name": "Balatro"
   },
   {
     "appid": 860950,
     "name": "Mark of the Ninja: Remastered"
   },
   {
-    "appid": 529340,
-    "name": "Victoria 3"
-  },
-  {
-    "appid": 3669620,
-    "name": "Warhammer Survivors"
-  },
-  {
-    "appid": 1222680,
-    "name": "Need for Speed™ Heat"
+    "appid": 2378900,
+    "name": "The Coffin of Andy and Leyley"
   },
   {
     "appid": 5480090,
     "name": "Idle War Legion: WW2"
   },
   {
-    "appid": 2482940,
-    "name": "Little Nightmares VR: Altered Echoes"
+    "appid": 1259420,
+    "name": "Days Gone"
   },
   {
-    "appid": 5181520,
-    "name": "Mycelarium"
-  },
-  {
-    "appid": 292000,
-    "name": "No More Room in Hell 2"
-  },
-  {
-    "appid": 5155360,
-    "name": "Hood Warfare 2"
-  },
-  {
-    "appid": 1158160,
-    "name": "Coral Island"
-  },
-  {
-    "appid": 1659420,
-    "name": "UNCHARTED™: Legacy of Thieves Collection"
+    "appid": 2479810,
+    "name": "Gray Zone Warfare"
   },
   {
     "appid": 4018610,
     "name": "A Game About Digging A Hole™ Together"
   },
   {
-    "appid": 204360,
-    "name": "Castle Crashers®"
+    "appid": 2482940,
+    "name": "Little Nightmares VR: Altered Echoes"
   },
   {
-    "appid": 349040,
-    "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4"
+    "appid": 940230,
+    "name": "Geoplanetical"
   },
   {
-    "appid": 333640,
-    "name": "Caves of Qud"
+    "appid": 1324780,
+    "name": "Easy Red 2"
   },
   {
-    "appid": 221040,
-    "name": "Resident Evil 6"
+    "appid": 1133870,
+    "name": "Space Engineers 2"
   },
   {
-    "appid": 286160,
-    "name": "Tabletop Simulator"
+    "appid": 2239710,
+    "name": "Into the Dead: Our Darkest Days"
   },
   {
-    "appid": 4618570,
-    "name": "Booster Pack Heroes"
+    "appid": 774361,
+    "name": "Blasphemous"
   },
   {
-    "appid": 2852190,
-    "name": "Monster Hunter Stories 3: Twisted Reflection"
+    "appid": 312520,
+    "name": "Rain World"
   },
   {
-    "appid": 582160,
-    "name": "Assassin's Creed® Origins"
+    "appid": 2537590,
+    "name": "Microsoft Flight Simulator 2024"
   },
   {
-    "appid": 447040,
-    "name": "Watch_Dogs® 2"
-  },
-  {
-    "appid": 264710,
-    "name": "Subnautica"
+    "appid": 2909400,
+    "name": "FINAL FANTASY VII REBIRTH"
   },
   {
     "appid": 5053270,
     "name": "Mithril"
   },
   {
+    "appid": 2484890,
+    "name": "Deeper Still"
+  },
+  {
+    "appid": 5133900,
+    "name": "Can 'Em All"
+  },
+  {
+    "appid": 5046430,
+    "name": "My Little Secret"
+  },
+  {
+    "appid": 5170690,
+    "name": "Techfront"
+  },
+  {
+    "appid": 3728280,
+    "name": "Kisaragi"
+  },
+  {
+    "appid": 3280350,
+    "name": "DEATH STRANDING 2: ON THE BEACH"
+  },
+  {
     "appid": 2542020,
     "name": "Duskfade"
   },
   {
-    "appid": 3314580,
-    "name": "Trash Day"
-  },
-  {
-    "appid": 359320,
-    "name": "Elite Dangerous"
-  },
-  {
-    "appid": 2185060,
-    "name": "Two Point Museum"
+    "appid": 5211690,
+    "name": "Ghillie Wars"
   },
   {
     "appid": 1118240,
     "name": "Lake"
   },
   {
-    "appid": 391220,
-    "name": "Rise of the Tomb Raider™"
+    "appid": 1169040,
+    "name": "Necesse"
   },
   {
-    "appid": 4668220,
-    "name": "Farm Factory Simulator"
+    "appid": 377160,
+    "name": "Fallout 4"
   },
   {
-    "appid": 435150,
-    "name": "Divinity: Original Sin 2 - Definitive Edition"
+    "appid": 960090,
+    "name": "Bloons TD 6"
   },
   {
-    "appid": 3859630,
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
+    "appid": 5520870,
+    "name": "Carrot Planet"
   },
   {
-    "appid": 2073250,
-    "name": "Rift of the NecroDancer"
+    "appid": 2886090,
+    "name": "Novice Dungeon Master"
   },
   {
-    "appid": 440900,
-    "name": "Conan Exiles Enhanced"
+    "appid": 3020510,
+    "name": "Heroes' Vow: Three Kingdoms"
   },
   {
-    "appid": 5076320,
-    "name": "Carpet Daddy"
+    "appid": 223470,
+    "name": "POSTAL 2"
   },
   {
-    "appid": 1295660,
-    "name": "Sid Meier's Civilization VII"
+    "appid": 2161700,
+    "name": "Persona 3 Reload"
   },
   {
-    "appid": 356190,
-    "name": "Middle-earth™: Shadow of War™"
+    "appid": 815370,
+    "name": "Green Hell"
   },
   {
-    "appid": 3722330,
-    "name": "Shift At Midnight"
+    "appid": 582160,
+    "name": "Assassin's Creed® Origins"
   },
   {
-    "appid": 266410,
-    "name": "iRacing"
+    "appid": 5006320,
+    "name": "A-Train 9 PRIME LINE"
   },
   {
-    "appid": 1533390,
-    "name": "Gorilla Tag"
+    "appid": 333640,
+    "name": "Caves of Qud"
   },
   {
-    "appid": 546560,
-    "name": "Half-Life: Alyx"
+    "appid": 1332010,
+    "name": "Stray"
   },
   {
-    "appid": 2483700,
-    "name": "HARMA"
+    "appid": 2537270,
+    "name": "4:AM"
   },
   {
-    "appid": 3569420,
-    "name": "Chained Beasts"
+    "appid": 5355460,
+    "name": "That Damn Grass"
   },
   {
-    "appid": 541570,
-    "name": "Sally Face - Episode One"
+    "appid": 2688950,
+    "name": "Planet Coaster 2"
   },
   {
-    "appid": 508440,
-    "name": "Totally Accurate Battle Simulator"
-  },
-  {
-    "appid": 220,
-    "name": "Half-Life 2"
-  },
-  {
-    "appid": 500,
-    "name": "Left 4 Dead"
-  },
-  {
-    "appid": 3521810,
-    "name": "Team Buddies"
-  },
-  {
-    "appid": 4414620,
-    "name": "Book Nook"
-  },
-  {
-    "appid": 1437760,
-    "name": "Peripeteia"
-  },
-  {
-    "appid": 3787240,
-    "name": "MARVEL Tōkon: Fighting Souls"
-  },
-  {
-    "appid": 2141730,
-    "name": "Backrooms: Escape Together"
-  },
-  {
-    "appid": 3590,
-    "name": "Plants vs. Zombies GOTY Edition"
-  },
-  {
-    "appid": 4485570,
-    "name": "Punch Upon a Time"
-  },
-  {
-    "appid": 4113940,
-    "name": "Sovereign Tower"
-  },
-  {
-    "appid": 2104890,
-    "name": "RoadCraft"
-  },
-  {
-    "appid": 620,
-    "name": "Portal 2"
-  },
-  {
-    "appid": 1913370,
-    "name": "OPERATOR"
-  },
-  {
-    "appid": 1677280,
-    "name": "Company of Heroes 3"
-  },
-  {
-    "appid": 1527950,
-    "name": "Wartales"
-  },
-  {
-    "appid": 2230980,
-    "name": "Caribbean Legend"
-  },
-  {
-    "appid": 3274580,
-    "name": "Anno 117: Pax Romana"
-  },
-  {
-    "appid": 219990,
-    "name": "Grim Dawn"
+    "appid": 2432860,
+    "name": "MENACE"
   },
   {
     "appid": 4021110,
     "name": "Factory Time"
   },
   {
-    "appid": 3054820,
-    "name": "DevilConnection"
+    "appid": 2584270,
+    "name": "Mortal Shell II"
   },
   {
-    "appid": 1853440,
-    "name": "Tropico 7"
+    "appid": 1876890,
+    "name": "Wandering Sword"
   },
   {
-    "appid": 454650,
-    "name": "DRAGON BALL XENOVERSE 2"
+    "appid": 5155360,
+    "name": "Hood Warfare 2"
   },
   {
-    "appid": 1145350,
-    "name": "Hades II"
+    "appid": 1488490,
+    "name": "Nivalis Nights"
   },
   {
-    "appid": 4380490,
-    "name": "Cat Mail Co."
+    "appid": 3787240,
+    "name": "MARVEL Tōkon: Fighting Souls"
   },
   {
-    "appid": 314650,
-    "name": "SpaceEngine"
+    "appid": 1149460,
+    "name": "ICARUS"
   },
   {
-    "appid": 412020,
-    "name": "Metro Exodus"
+    "appid": 945360,
+    "name": "Among Us"
   },
   {
-    "appid": 2291340,
-    "name": "The Baby In Yellow"
+    "appid": 1206560,
+    "name": "WorldBox - God Simulator"
+  },
+  {
+    "appid": 2054970,
+    "name": "Dragon's Dogma 2"
+  },
+  {
+    "appid": 2840770,
+    "name": "Avatar: Frontiers of Pandora™"
   },
   {
     "appid": 2853730,
     "name": "Skull and Bones"
   },
   {
-    "appid": 2198150,
-    "name": "Tiny Glade"
+    "appid": 4231820,
+    "name": "Castlevania: Belmont's Curse"
   },
   {
-    "appid": 2060160,
-    "name": "The Farmer Was Replaced"
+    "appid": 3010850,
+    "name": "Gears of War: E-Day"
   },
   {
-    "appid": 3195580,
-    "name": "lily's world XD"
+    "appid": 3493540,
+    "name": "Transport Fever 3"
   },
   {
-    "appid": 5160800,
-    "name": "Find The Needle"
-  },
-  {
-    "appid": 2784470,
-    "name": "9 Kings"
-  },
-  {
-    "appid": 3844970,
-    "name": "Burglin' Gnomes"
-  },
-  {
-    "appid": 289650,
-    "name": "Assassin's Creed® Unity"
-  },
-  {
-    "appid": 3345950,
-    "name": "Capote"
+    "appid": 2221490,
+    "name": "Tom Clancy’s The Division® 2"
   },
   {
     "appid": 2908500,
     "name": "Buggos 2"
   },
   {
-    "appid": 1286220,
-    "name": "Sea Power : Naval Combat in the Missile Age"
-  },
-  {
-    "appid": 238320,
-    "name": "Outlast"
-  },
-  {
-    "appid": 4484810,
-    "name": "Winter Whiskers"
-  },
-  {
-    "appid": 39210,
-    "name": "FINAL FANTASY XIV Online"
-  },
-  {
-    "appid": 2087540,
-    "name": "Escape from Playtime"
-  },
-  {
-    "appid": 2340520,
-    "name": "Tales of Seikyu"
-  },
-  {
-    "appid": 21690,
-    "name": "Resident Evil 5"
-  },
-  {
-    "appid": 2290180,
-    "name": "Riders Republic"
-  },
-  {
-    "appid": 1766060,
-    "name": "HumanitZ"
+    "appid": 3432860,
+    "name": "Psycho-Sleuth"
   },
   {
     "appid": 5416430,
     "name": "The Hero's Legacy"
   },
   {
-    "appid": 4540240,
-    "name": "International Football Manager 27"
+    "appid": 4618570,
+    "name": "Booster Pack Heroes"
   },
   {
-    "appid": 1267540,
-    "name": "WRC 9 FIA World Rally Championship"
+    "appid": 2402680,
+    "name": "Dimraeth"
   },
   {
-    "appid": 4225980,
-    "name": "Trails in the Sky 2nd Chapter"
+    "appid": 208650,
+    "name": "Batman™: Arkham Knight"
   },
   {
-    "appid": 22380,
-    "name": "Fallout: New Vegas"
+    "appid": 3195580,
+    "name": "lily's world XD"
   },
   {
-    "appid": 4088360,
-    "name": "Funeral for the Sun"
+    "appid": 107410,
+    "name": "Arma 3"
   },
   {
-    "appid": 4876650,
-    "name": "Never Sort By Color"
+    "appid": 4668220,
+    "name": "Farm Factory Simulator"
   },
   {
-    "appid": 3405690,
-    "name": "EA SPORTS FC™ 26"
+    "appid": 2710920,
+    "name": "Aeterna Lucis"
   },
   {
-    "appid": 1984270,
-    "name": "Digimon Story Time Stranger"
+    "appid": 2852190,
+    "name": "Monster Hunter Stories 3: Twisted Reflection"
   },
   {
-    "appid": 2417610,
-    "name": "METAL GEAR SOLID Δ: SNAKE EATER"
+    "appid": 1256670,
+    "name": "Library Of Ruina"
   },
   {
-    "appid": 4045480,
-    "name": "Drawquarium"
+    "appid": 1466060,
+    "name": "Tainted Grail: The Fall of Avalon"
   },
   {
-    "appid": 4251460,
-    "name": "Godzilla: Destroy All Monsters Melee Remastered"
+    "appid": 2340520,
+    "name": "Tales of Seikyu"
   },
   {
-    "appid": 1733690,
-    "name": "Mandate Order"
+    "appid": 3669620,
+    "name": "Warhammer Survivors"
   },
   {
-    "appid": 1782120,
-    "name": "ZERO Sievert"
+    "appid": 2950790,
+    "name": "IRON NEST: Heavy Turret Simulator"
   },
   {
-    "appid": 3810510,
-    "name": "DERELIKT"
+    "appid": 1966720,
+    "name": "Lethal Company"
   },
   {
-    "appid": 870780,
-    "name": "CONTROL Ultimate Edition"
+    "appid": 292000,
+    "name": "No More Room in Hell 2"
   },
   {
-    "appid": 12200,
-    "name": "Bully: Scholarship Edition"
+    "appid": 1158160,
+    "name": "Coral Island"
   },
   {
-    "appid": 1150690,
-    "name": "OMORI"
+    "appid": 2483700,
+    "name": "HARMA"
   },
   {
-    "appid": 2454960,
-    "name": "The Great Villainess: Strategy of Lily"
+    "appid": 701160,
+    "name": "Kingdom Two Crowns"
   },
   {
-    "appid": 844590,
-    "name": "Hypnospace Outlaw"
+    "appid": 699130,
+    "name": "World War Z"
   },
   {
-    "appid": 3808690,
-    "name": "Pathogenic"
+    "appid": 349040,
+    "name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4"
   },
   {
-    "appid": 1604270,
-    "name": "Broken Arrow"
-  },
-  {
-    "appid": 524220,
-    "name": "NieR:Automata™"
-  },
-  {
-    "appid": 3834090,
-    "name": "YAPYAP"
+    "appid": 1129580,
+    "name": "Medieval Dynasty"
   },
   {
     "appid": 3820000,
     "name": "BOT.VINNIK Chess Masters Academy"
   },
   {
-    "appid": 2536520,
-    "name": "Diablo II: Resurrected – Infernal Edition"
+    "appid": 3314580,
+    "name": "Trash Day"
   },
   {
-    "appid": 3917090,
-    "name": "Assetto Corsa Rally"
+    "appid": 844590,
+    "name": "Hypnospace Outlaw"
   },
   {
-    "appid": 1850570,
-    "name": "DEATH STRANDING DIRECTOR'S CUT"
+    "appid": 1783560,
+    "name": "The Last Caretaker"
   },
   {
-    "appid": 1368140,
-    "name": "Corsair Cove"
+    "appid": 1817070,
+    "name": "Marvel’s Spider-Man Remastered"
   },
   {
-    "appid": 4358690,
-    "name": "Graveyard Keeper 2"
+    "appid": 2320980,
+    "name": "Loftia"
   },
   {
-    "appid": 1262350,
-    "name": "SIGNALIS"
+    "appid": 1857950,
+    "name": "VEIN"
   },
   {
-    "appid": 1144400,
-    "name": "Senren＊Banka"
+    "appid": 2646460,
+    "name": "Soulmask"
+  },
+  {
+    "appid": 570940,
+    "name": "DARK SOULS™: REMASTERED"
+  },
+  {
+    "appid": 1462040,
+    "name": "FINAL FANTASY VII REMAKE INTERGRADE"
+  },
+  {
+    "appid": 977950,
+    "name": "A Dance of Fire and Ice"
+  },
+  {
+    "appid": 881020,
+    "name": "Granblue Fantasy: Relink"
+  },
+  {
+    "appid": 307780,
+    "name": "Mortal Kombat X"
+  },
+  {
+    "appid": 703080,
+    "name": "Planet Zoo"
   },
   {
     "appid": 4093040,
     "name": "Saimin Gakuen: Intrusion Edition"
   },
   {
-    "appid": 4678800,
-    "name": "Train Sim World® 7"
+    "appid": 1268750,
+    "name": "Starship Troopers: Extermination"
   },
   {
-    "appid": 3195790,
-    "name": "White Knuckle"
+    "appid": 457140,
+    "name": "Oxygen Not Included"
   },
   {
-    "appid": 504230,
-    "name": "Celeste"
+    "appid": 4225980,
+    "name": "Trails in the Sky 2nd Chapter"
   },
   {
-    "appid": 5303060,
-    "name": "Dear Passengers: Airline Chaos"
+    "appid": 3722330,
+    "name": "Shift At Midnight"
   },
   {
-    "appid": 4905780,
-    "name": "The Apothecary Diaries: The False Imperial Brother"
+    "appid": 1677110,
+    "name": "Lightyear Frontier"
   },
   {
-    "appid": 3020,
-    "name": "Call of Juarez"
-  },
-  {
-    "appid": 3115160,
-    "name": "Warhammer 40,000: Boltgun 2"
-  },
-  {
-    "appid": 1794680,
-    "name": "Vampire Survivors"
+    "appid": 690830,
+    "name": "Foundation"
   },
   {
     "appid": 1309710,
     "name": "The Stone of Madness"
   },
   {
-    "appid": 2540650,
-    "name": "Keyframes"
+    "appid": 2454960,
+    "name": "The Great Villainess: Strategy of Lily"
   },
   {
-    "appid": 585420,
-    "name": "Trailmakers"
+    "appid": 264710,
+    "name": "Subnautica"
   },
   {
-    "appid": 424840,
-    "name": "Little Nightmares"
+    "appid": 4484810,
+    "name": "Winter Whiskers"
   },
   {
-    "appid": 686810,
-    "name": "Hell Let Loose"
+    "appid": 1267540,
+    "name": "WRC 9 FIA World Rally Championship"
   },
   {
-    "appid": 3204330,
-    "name": "County of Fortune"
+    "appid": 289650,
+    "name": "Assassin's Creed® Unity"
   },
   {
-    "appid": 1116050,
-    "name": "Starminer"
+    "appid": 477160,
+    "name": "Human Fall Flat"
   },
   {
-    "appid": 627270,
-    "name": "Injustice™ 2"
+    "appid": 784150,
+    "name": "Workers & Resources: Soviet Republic"
   },
   {
-    "appid": 1162750,
-    "name": "Songs of Syx"
-  },
-  {
-    "appid": 244450,
-    "name": "Men of War: Assault Squad 2"
-  },
-  {
-    "appid": 5046430,
-    "name": "My Little Secret"
+    "appid": 976730,
+    "name": "Halo: The Master Chief Collection"
   },
   {
     "appid": 5588570,
@@ -2648,352 +2196,360 @@
     "name": "Colonials"
   },
   {
-    "appid": 3601810,
-    "name": "Clear the Snow"
+    "appid": 5181520,
+    "name": "Mycelarium"
   },
   {
-    "appid": 2659410,
-    "name": "Elta: Defy All Gods"
+    "appid": 3020,
+    "name": "Call of Juarez"
   },
   {
-    "appid": 3276050,
-    "name": "SpaceCraft"
+    "appid": 427410,
+    "name": "Abiotic Factor"
   },
   {
-    "appid": 392160,
-    "name": "X4: Foundations"
+    "appid": 1657630,
+    "name": "Slime Rancher 2"
   },
   {
-    "appid": 1809540,
-    "name": "Nine Sols"
+    "appid": 233860,
+    "name": "Kenshi"
   },
   {
-    "appid": 2142790,
-    "name": "Fields of Mistria"
+    "appid": 359320,
+    "name": "Elite Dangerous"
   },
   {
-    "appid": 3934250,
-    "name": "Village in the Shade"
+    "appid": 4540240,
+    "name": "International Football Manager 27"
   },
   {
-    "appid": 1922560,
-    "name": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition"
+    "appid": 2073250,
+    "name": "Rift of the NecroDancer"
   },
   {
-    "appid": 5149680,
-    "name": "Kiosco Simulator"
+    "appid": 2567870,
+    "name": "Chained Together"
   },
   {
-    "appid": 3548580,
-    "name": "Chill with You : Lo-Fi Story"
+    "appid": 1222680,
+    "name": "Need for Speed™ Heat"
   },
   {
-    "appid": 1934680,
-    "name": "Age of Mythology: Retold"
+    "appid": 1853440,
+    "name": "Tropico 7"
   },
   {
-    "appid": 1154030,
-    "name": "Titan Quest II"
+    "appid": 1627720,
+    "name": "Lies of P"
   },
   {
-    "appid": 678950,
-    "name": "DRAGON BALL FighterZ"
+    "appid": 2087540,
+    "name": "Escape from Playtime"
   },
   {
-    "appid": 1604030,
-    "name": "V Rising"
+    "appid": 1437760,
+    "name": "Peripeteia"
+  },
+  {
+    "appid": 541570,
+    "name": "Sally Face - Episode One"
   },
   {
     "appid": 4426010,
     "name": "Seven Nights Ghost 2"
   },
   {
-    "appid": 1629520,
-    "name": "A Little to the Left"
+    "appid": 4113940,
+    "name": "Sovereign Tower"
+  },
+  {
+    "appid": 2230980,
+    "name": "Caribbean Legend"
+  },
+  {
+    "appid": 4088360,
+    "name": "Funeral for the Sun"
+  },
+  {
+    "appid": 3892270,
+    "name": "Gamble With Your Friends"
   },
   {
     "appid": 2375530,
     "name": "Descenders Next"
   },
   {
-    "appid": 4715160,
-    "name": "Finals Week ✍🏻"
+    "appid": 4416300,
+    "name": "Yu-Gi-Oh! TAG FORCE GX"
   },
   {
-    "appid": 1932640,
-    "name": "Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars"
+    "appid": 3569420,
+    "name": "Chained Beasts"
   },
   {
-    "appid": 3739580,
-    "name": "KORRIDOR"
+    "appid": 4251460,
+    "name": "Godzilla: Destroy All Monsters Melee Remastered"
   },
   {
-    "appid": 5196330,
-    "name": "IT THINKS! - Build Your Own GPU"
+    "appid": 1172620,
+    "name": "Sea of Thieves: 2026 Edition"
   },
   {
-    "appid": 4339280,
-    "name": "ShipShaper"
+    "appid": 4485570,
+    "name": "Punch Upon a Time"
   },
   {
-    "appid": 1082430,
-    "name": "Before Your Eyes"
+    "appid": 4380490,
+    "name": "Cat Mail Co."
   },
   {
-    "appid": 4018330,
-    "name": "Lord of Undead"
+    "appid": 266410,
+    "name": "iRacing"
   },
   {
-    "appid": 2231380,
-    "name": "Tom Clancy's Ghost Recon® Breakpoint"
+    "appid": 1659420,
+    "name": "UNCHARTED™: Legacy of Thieves Collection"
   },
   {
-    "appid": 1057090,
-    "name": "Ori and the Will of the Wisps"
+    "appid": 4414620,
+    "name": "Book Nook"
   },
   {
     "appid": 3693650,
     "name": "Thrifty Business"
   },
   {
-    "appid": 306130,
-    "name": "The Elder Scrolls® Online"
+    "appid": 1677280,
+    "name": "Company of Heroes 3"
   },
   {
-    "appid": 4258930,
-    "name": "Modified Girl Eurie!"
+    "appid": 805550,
+    "name": "Assetto Corsa Competizione"
+  },
+  {
+    "appid": 1295660,
+    "name": "Sid Meier's Civilization VII"
+  },
+  {
+    "appid": 447040,
+    "name": "Watch_Dogs® 2"
+  },
+  {
+    "appid": 391220,
+    "name": "Rise of the Tomb Raider™"
+  },
+  {
+    "appid": 5160800,
+    "name": "Find The Needle"
+  },
+  {
+    "appid": 3917090,
+    "name": "Assetto Corsa Rally"
+  },
+  {
+    "appid": 2114740,
+    "name": "Blasphemous 2"
+  },
+  {
+    "appid": 3276050,
+    "name": "SpaceCraft"
+  },
+  {
+    "appid": 3195790,
+    "name": "White Knuckle"
   },
   {
     "appid": 3035570,
     "name": "Assassin's Creed Mirage"
   },
   {
-    "appid": 3556750,
-    "name": "Warhammer 40,000: Dawn of War - Definitive Edition"
+    "appid": 1144400,
+    "name": "Senren＊Banka"
   },
   {
-    "appid": 2475490,
-    "name": "Mouthwashing"
+    "appid": 1984270,
+    "name": "Digimon Story Time Stranger"
   },
   {
-    "appid": 1989270,
-    "name": "Slay the Princess — The Pristine Cut"
+    "appid": 454650,
+    "name": "DRAGON BALL XENOVERSE 2"
   },
   {
-    "appid": 499170,
-    "name": "Order of the Sinking Star"
+    "appid": 500,
+    "name": "Left 4 Dead"
   },
   {
-    "appid": 235460,
-    "name": "METAL GEAR RISING: REVENGEANCE"
+    "appid": 2585860,
+    "name": "Ruins To Fortress"
   },
   {
-    "appid": 860510,
-    "name": "Little Nightmares II"
+    "appid": 1574820,
+    "name": "Until Then"
   },
   {
-    "appid": 1366540,
-    "name": "Dyson Sphere Program"
+    "appid": 1527950,
+    "name": "Wartales"
   },
   {
-    "appid": 254700,
-    "name": "Resident Evil 4 (2005)"
-  },
-  {
-    "appid": 2397300,
-    "name": "Half Sword"
-  },
-  {
-    "appid": 880940,
-    "name": "Pummel Party"
-  },
-  {
-    "appid": 646570,
-    "name": "Slay the Spire"
+    "appid": 10,
+    "name": "Counter-Strike"
   },
   {
     "appid": 3193990,
     "name": "Trading Kingdom"
   },
   {
-    "appid": 2715880,
-    "name": "Farmer's Diary"
+    "appid": 4678800,
+    "name": "Train Sim World® 7"
   },
   {
-    "appid": 5020310,
-    "name": "Dub Together"
+    "appid": 2536520,
+    "name": "Diablo II: Resurrected – Infernal Edition"
+  },
+  {
+    "appid": 1145350,
+    "name": "Hades II"
+  },
+  {
+    "appid": 3054820,
+    "name": "DevilConnection"
+  },
+  {
+    "appid": 4045480,
+    "name": "Drawquarium"
+  },
+  {
+    "appid": 1733690,
+    "name": "Mandate Order"
+  },
+  {
+    "appid": 2141730,
+    "name": "Backrooms: Escape Together"
   },
   {
     "appid": 2582320,
     "name": "Mixtape"
   },
   {
-    "appid": 207610,
-    "name": "The Walking Dead"
+    "appid": 1562430,
+    "name": "DREDGE"
   },
   {
-    "appid": 1645820,
-    "name": "SurrounDead"
+    "appid": 4905780,
+    "name": "The Apothecary Diaries: The False Imperial Brother"
   },
   {
-    "appid": 747660,
-    "name": "Five Nights at Freddy's: Security Breach"
-  },
-  {
-    "appid": 1817190,
-    "name": "Marvel’s Spider-Man: Miles Morales"
-  },
-  {
-    "appid": 3222640,
-    "name": "Wild West Pioneers"
-  },
-  {
-    "appid": 761620,
-    "name": "Beholder 2"
-  },
-  {
-    "appid": 2215200,
-    "name": "LEGO® Batman™: Legacy of the Dark Knight"
-  },
-  {
-    "appid": 1237950,
-    "name": "STAR WARS™ Battlefront™ II"
-  },
-  {
-    "appid": 2594620,
-    "name": "Figure Drawing Garden"
-  },
-  {
-    "appid": 3884860,
-    "name": "The Wolf Among Us Remastered"
-  },
-  {
-    "appid": 2684630,
-    "name": "Endacopia"
+    "appid": 3808690,
+    "name": "Pathogenic"
   },
   {
     "appid": 8850,
     "name": "BioShock® 2"
   },
   {
-    "appid": 1468810,
-    "name": "鬼谷八荒 Tale of Immortal"
+    "appid": 1971870,
+    "name": "Mortal Kombat 1"
   },
   {
-    "appid": 3687090,
-    "name": "Dice Hoarder"
+    "appid": 244450,
+    "name": "Men of War: Assault Squad 2"
   },
   {
-    "appid": 2138720,
-    "name": "REMATCH"
+    "appid": 1082430,
+    "name": "Before Your Eyes"
   },
   {
-    "appid": 3024130,
-    "name": "PAO PAO"
+    "appid": 1040200,
+    "name": "Crime Scene Cleaner"
   },
   {
-    "appid": 4163520,
-    "name": "Mermaids are Seafood"
+    "appid": 221040,
+    "name": "Resident Evil 6"
   },
   {
-    "appid": 2416450,
-    "name": "MOUSE: P.I. For Hire"
+    "appid": 204360,
+    "name": "Castle Crashers®"
   },
   {
-    "appid": 552520,
-    "name": "Far Cry® 5"
+    "appid": 286160,
+    "name": "Tabletop Simulator"
   },
   {
-    "appid": 4528040,
-    "name": "Sol One"
+    "appid": 508440,
+    "name": "Totally Accurate Battle Simulator"
   },
   {
-    "appid": 2871520,
-    "name": "Deep Dish Dungeon"
+    "appid": 4258930,
+    "name": "Modified Girl Eurie!"
   },
   {
-    "appid": 2172010,
-    "name": "Until Dawn™"
+    "appid": 4876650,
+    "name": "Never Sort By Color"
   },
   {
-    "appid": 3024040,
-    "name": "Stronghold Crusader: Definitive Edition"
+    "appid": 1913370,
+    "name": "OPERATOR"
   },
   {
-    "appid": 324160,
-    "name": "CLANNAD"
+    "appid": 220,
+    "name": "Half-Life 2"
   },
   {
-    "appid": 3117820,
-    "name": "Sultan's Game"
+    "appid": 238320,
+    "name": "Outlast"
   },
   {
-    "appid": 933110,
-    "name": "Age of Empires III: Definitive Edition"
+    "appid": 5149680,
+    "name": "Kiosco Simulator"
   },
   {
-    "appid": 3097560,
-    "name": "Liar's Bar"
+    "appid": 207610,
+    "name": "The Walking Dead"
   },
   {
-    "appid": 220200,
-    "name": "Kerbal Space Program"
+    "appid": 627270,
+    "name": "Injustice™ 2"
   },
   {
-    "appid": 449800,
-    "name": "Attack on Titan / A.O.T. Wings of Freedom"
+    "appid": 870780,
+    "name": "CONTROL Ultimate Edition"
   },
   {
-    "appid": 204100,
-    "name": "Max Payne 3"
-  },
-  {
-    "appid": 675010,
-    "name": "MudRunner"
-  },
-  {
-    "appid": 1631270,
-    "name": "StarRupture"
+    "appid": 3590,
+    "name": "Plants vs. Zombies GOTY Edition"
   },
   {
     "appid": 4340180,
     "name": "Ash of the Covenant"
   },
   {
-    "appid": 4601470,
-    "name": "Going my way?"
+    "appid": 3345950,
+    "name": "Capote"
   },
   {
-    "appid": 5066010,
-    "name": "Here Comes the Horde"
+    "appid": 2185060,
+    "name": "Two Point Museum"
   },
   {
-    "appid": 4661070,
-    "name": "HANDS OVER"
+    "appid": 2198150,
+    "name": "Tiny Glade"
   },
   {
-    "appid": 1239080,
-    "name": "Door Kickers 2: Task Force North"
+    "appid": 620,
+    "name": "Portal 2"
   },
   {
     "appid": 4896660,
     "name": "Boxing Tycoon"
   },
   {
-    "appid": 1483870,
-    "name": "Draw & Guess"
+    "appid": 1782120,
+    "name": "ZERO Sievert"
   },
   {
-    "appid": 1669000,
-    "name": "Age of Wonders 4"
-  },
-  {
-    "appid": 203160,
-    "name": "Tomb Raider Game of the Year"
-  },
-  {
-    "appid": 4911450,
-    "name": "shatAAAAp!"
+    "appid": 314650,
+    "name": "SpaceEngine"
   },
   {
     "appid": 3989960,
@@ -3004,196 +2560,148 @@
     "name": "The Darkside Detective: A Fumble in the Dark"
   },
   {
-    "appid": 2121510,
-    "name": "Tenebris Somnia"
+    "appid": 440900,
+    "name": "Conan Exiles Enhanced"
   },
   {
-    "appid": 3624140,
-    "name": "Wanderburg"
+    "appid": 3548580,
+    "name": "Chill with You : Lo-Fi Story"
   },
   {
-    "appid": 1913120,
-    "name": "Tears of Metal"
+    "appid": 2495100,
+    "name": "Hello Kitty Island Adventure"
   },
   {
-    "appid": 1331550,
-    "name": "Big Ambitions"
+    "appid": 21690,
+    "name": "Resident Evil 5"
   },
   {
-    "appid": 4521650,
-    "name": "Farm & Feast"
-  },
-  {
-    "appid": 3373500,
-    "name": "Scavland"
-  },
-  {
-    "appid": 2168680,
-    "name": "Nuclear Option"
-  },
-  {
-    "appid": 1912410,
-    "name": "Minecraft Dungeons II"
-  },
-  {
-    "appid": 70,
-    "name": "Half-Life"
-  },
-  {
-    "appid": 282070,
-    "name": "This War of Mine"
-  },
-  {
-    "appid": 2860490,
-    "name": "Warota: I Live Next to The Demon King's Castle LOL"
-  },
-  {
-    "appid": 20920,
-    "name": "The Witcher 2: Assassins of Kings Enhanced Edition"
-  },
-  {
-    "appid": 4277960,
-    "name": "SGS Vietnam War"
-  },
-  {
-    "appid": 2139330,
-    "name": "Auto Immune"
-  },
-  {
-    "appid": 4643090,
-    "name": "The NOexistenceN of Lilith"
-  },
-  {
-    "appid": 1145360,
-    "name": "Hades"
+    "appid": 678950,
+    "name": "DRAGON BALL FighterZ"
   },
   {
     "appid": 5307680,
     "name": "Pickle Factory"
   },
   {
-    "appid": 5404010,
-    "name": "Cinderwake"
+    "appid": 4277960,
+    "name": "SGS Vietnam War"
   },
   {
-    "appid": 916440,
-    "name": "Anno 1800"
+    "appid": 4715160,
+    "name": "Finals Week ✍🏻"
   },
   {
-    "appid": 2552430,
-    "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
+    "appid": 12200,
+    "name": "Bully: Scholarship Edition"
   },
   {
-    "appid": 1605850,
-    "name": "ZeroSpace"
+    "appid": 219990,
+    "name": "Grim Dawn"
   },
   {
-    "appid": 3907790,
-    "name": "OxyRail"
+    "appid": 435150,
+    "name": "Divinity: Original Sin 2 - Definitive Edition"
   },
   {
-    "appid": 1647220,
-    "name": "Once,in Times of Chaos"
+    "appid": 2540650,
+    "name": "Keyframes"
   },
   {
-    "appid": 2781660,
-    "name": "Dawn of Defense"
+    "appid": 4339280,
+    "name": "ShipShaper"
   },
   {
-    "appid": 4131730,
-    "name": "VHOLUME"
+    "appid": 1483870,
+    "name": "Draw & Guess"
+  },
+  {
+    "appid": 1629520,
+    "name": "A Little to the Left"
+  },
+  {
+    "appid": 1150690,
+    "name": "OMORI"
+  },
+  {
+    "appid": 392160,
+    "name": "X4: Foundations"
+  },
+  {
+    "appid": 22380,
+    "name": "Fallout: New Vegas"
+  },
+  {
+    "appid": 4911450,
+    "name": "shatAAAAp!"
+  },
+  {
+    "appid": 3115160,
+    "name": "Warhammer 40,000: Boltgun 2"
+  },
+  {
+    "appid": 3204330,
+    "name": "County of Fortune"
   },
   {
     "appid": 1069660,
     "name": "Ultimate Admiral: Dreadnoughts"
   },
   {
-    "appid": 1335830,
-    "name": "Len's Island"
+    "appid": 3405690,
+    "name": "EA SPORTS FC™ 26"
   },
   {
-    "appid": 2670630,
-    "name": "Supermarket Simulator"
+    "appid": 1766060,
+    "name": "HumanitZ"
   },
   {
-    "appid": 1062090,
-    "name": "Timberborn"
+    "appid": 1154030,
+    "name": "Titan Quest II"
   },
   {
-    "appid": 750920,
-    "name": "Shadow of the Tomb Raider: Definitive Edition"
-  },
-  {
-    "appid": 2938980,
-    "name": "Unfriendly Friend"
-  },
-  {
-    "appid": 962130,
-    "name": "Grounded"
+    "appid": 356190,
+    "name": "Middle-earth™: Shadow of War™"
   },
   {
     "appid": 5524610,
     "name": "Goblin Must Clean"
   },
   {
-    "appid": 5520870,
-    "name": "Carrot Planet"
-  },
-  {
     "appid": 3551950,
     "name": "Tribes"
   },
   {
-    "appid": 4528660,
-    "name": "Dino Epoch: Fantasy Tale"
+    "appid": 2172010,
+    "name": "Until Dawn™"
   },
   {
-    "appid": 2275440,
-    "name": "Solar Nations 2"
+    "appid": 2784470,
+    "name": "9 Kings"
   },
   {
-    "appid": 1824220,
-    "name": "Chivalry 2"
+    "appid": 39210,
+    "name": "FINAL FANTASY XIV Online"
   },
   {
-    "appid": 3167020,
-    "name": "Escape From Duckov"
+    "appid": 529340,
+    "name": "Victoria 3"
   },
   {
-    "appid": 1285190,
-    "name": "Borderlands 4"
+    "appid": 424840,
+    "name": "Little Nightmares"
   },
   {
     "appid": 2787860,
     "name": "Mythical Whalers"
   },
   {
-    "appid": 5245810,
-    "name": "ForgeTax"
+    "appid": 3687090,
+    "name": "Dice Hoarder"
   },
   {
-    "appid": 3595230,
-    "name": "Call of Duty®: Modern Warfare® II"
-  },
-  {
-    "appid": 3017860,
-    "name": "DOOM: The Dark Ages"
-  },
-  {
-    "appid": 1693980,
-    "name": "Dead Space"
-  },
-  {
-    "appid": 287700,
-    "name": "METAL GEAR SOLID V: THE PHANTOM PAIN"
-  },
-  {
-    "appid": 244850,
-    "name": "Space Engineers"
-  },
-  {
-    "appid": 460930,
-    "name": "Tom Clancy's Ghost Recon® Wildlands"
+    "appid": 324160,
+    "name": "CLANNAD"
   },
   {
     "appid": 5353570,
@@ -3204,32 +2712,32 @@
     "name": "Shunt & Haul: Rail Logistics"
   },
   {
-    "appid": 3758950,
-    "name": "Death at Fleming Manor"
+    "appid": 1492070,
+    "name": "Sker Ritual"
   },
   {
-    "appid": 3064810,
-    "name": "Strategos"
+    "appid": 1162750,
+    "name": "Songs of Syx"
   },
   {
-    "appid": 3699590,
-    "name": "Well Dweller"
+    "appid": 2290180,
+    "name": "Riders Republic"
   },
   {
-    "appid": 2543830,
-    "name": "Way of the Hunter 2"
+    "appid": 585420,
+    "name": "Trailmakers"
   },
   {
-    "appid": 2968420,
-    "name": "PowerWash Simulator 2"
+    "appid": 1809540,
+    "name": "Nine Sols"
   },
   {
-    "appid": 3214610,
-    "name": "Cinderia"
+    "appid": 3274580,
+    "name": "Anno 117: Pax Romana"
   },
   {
-    "appid": 476600,
-    "name": "Call of Duty®: WWII"
+    "appid": 2138720,
+    "name": "REMATCH"
   },
   {
     "appid": 4456110,
@@ -3240,516 +2748,448 @@
     "name": "Ashram Online"
   },
   {
-    "appid": 5513420,
-    "name": "C.L.T."
+    "appid": 2715880,
+    "name": "Farmer's Diary"
   },
   {
-    "appid": 2229850,
-    "name": "Command & Conquer Red Alert™ 2 and Yuri’s Revenge™"
+    "appid": 1850570,
+    "name": "DEATH STRANDING DIRECTOR'S CUT"
   },
   {
     "appid": 5362650,
     "name": "UNDIVIDED"
   },
   {
-    "appid": 2424420,
-    "name": "Avatar Legends: The Fighting Game"
+    "appid": 3601810,
+    "name": "Clear the Snow"
   },
   {
-    "appid": 1492070,
-    "name": "Sker Ritual"
+    "appid": 2659410,
+    "name": "Elta: Defy All Gods"
   },
   {
-    "appid": 2103140,
-    "name": "Magicraft"
+    "appid": 1286220,
+    "name": "Sea Power : Naval Combat in the Missile Age"
   },
   {
-    "appid": 2863680,
-    "name": "ZERO PARADES: Director's Cut"
+    "appid": 1533390,
+    "name": "Gorilla Tag"
   },
   {
-    "appid": 666150,
-    "name": "Prehistoric Kingdom"
+    "appid": 5168960,
+    "name": "Aldmark Calls for Aid"
   },
   {
-    "appid": 1250410,
-    "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition"
+    "appid": 5020310,
+    "name": "Dub Together"
   },
   {
-    "appid": 1584090,
-    "name": "Touhou Mystia's Izakaya"
+    "appid": 3810510,
+    "name": "DERELIKT"
   },
   {
-    "appid": 1408080,
-    "name": "Minigame Madness"
+    "appid": 499170,
+    "name": "Order of the Sinking Star"
   },
   {
-    "appid": 4760480,
-    "name": "You Are Empty: Absolute Edition"
+    "appid": 2475490,
+    "name": "Mouthwashing"
   },
   {
-    "appid": 2825530,
-    "name": "Beholder: Conductor"
+    "appid": 2104890,
+    "name": "RoadCraft"
   },
   {
-    "appid": 3215050,
-    "name": "Surviving Mars: Relaunched"
+    "appid": 1604270,
+    "name": "Broken Arrow"
   },
   {
-    "appid": 1273400,
-    "name": "Construction Simulator"
+    "appid": 2142790,
+    "name": "Fields of Mistria"
   },
   {
-    "appid": 319510,
-    "name": "Five Nights at Freddy's"
+    "appid": 1057090,
+    "name": "Ori and the Will of the Wisps"
   },
   {
-    "appid": 463530,
-    "name": "Empires of the Undergrowth"
+    "appid": 4643090,
+    "name": "The NOexistenceN of Lilith"
   },
   {
-    "appid": 5343400,
-    "name": "Car Flipper"
+    "appid": 4018330,
+    "name": "Lord of Undead"
   },
   {
-    "appid": 2536720,
-    "name": "U.V.S. Nirmana"
+    "appid": 3884860,
+    "name": "The Wolf Among Us Remastered"
   },
   {
-    "appid": 1127500,
-    "name": "Mini Motorways"
+    "appid": 3024130,
+    "name": "PAO PAO"
   },
   {
-    "appid": 1321680,
-    "name": "Hello Neighbor 2"
+    "appid": 5129730,
+    "name": "Living with a Runaway Girl ~A Lovey-Dovey Life with Lowkey Gamer High School Girl~"
   },
   {
-    "appid": 282140,
-    "name": "SOMA"
+    "appid": 4661070,
+    "name": "HANDS OVER"
   },
   {
-    "appid": 241930,
-    "name": "Middle-earth™: Shadow of Mordor™"
+    "appid": 3934250,
+    "name": "Village in the Shade"
+  },
+  {
+    "appid": 1794680,
+    "name": "Vampire Survivors"
   },
   {
     "appid": 5030470,
     "name": "Red Ball 4"
   },
   {
-    "appid": 3372060,
-    "name": "Hell Maiden"
+    "appid": 3222640,
+    "name": "Wild West Pioneers"
   },
   {
-    "appid": 2373990,
-    "name": "Solo Leveling: ARISE OVERDRIVE"
+    "appid": 1127500,
+    "name": "Mini Motorways"
+  },
+  {
+    "appid": 2552430,
+    "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-"
+  },
+  {
+    "appid": 4358690,
+    "name": "Graveyard Keeper 2"
+  },
+  {
+    "appid": 282070,
+    "name": "This War of Mine"
+  },
+  {
+    "appid": 524220,
+    "name": "NieR:Automata™"
+  },
+  {
+    "appid": 1922560,
+    "name": "Plants vs. Zombies™ Garden Warfare 2: Deluxe Edition"
+  },
+  {
+    "appid": 20920,
+    "name": "The Witcher 2: Assassins of Kings Enhanced Edition"
   },
   {
     "appid": 5139780,
     "name": "Devour & Evolve"
   },
   {
-    "appid": 4308420,
-    "name": "Arizona Sunshine®"
+    "appid": 4163520,
+    "name": "Mermaids are Seafood"
   },
   {
-    "appid": 2059170,
-    "name": "Quasimorph"
+    "appid": 2594620,
+    "name": "Figure Drawing Garden"
   },
   {
-    "appid": 1184370,
-    "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition"
+    "appid": 5245810,
+    "name": "ForgeTax"
   },
   {
-    "appid": 2271930,
-    "name": "IfSunSets"
+    "appid": 1116050,
+    "name": "Starminer"
   },
   {
-    "appid": 2014780,
-    "name": "X-Plane 12"
+    "appid": 1989270,
+    "name": "Slay the Princess — The Pristine Cut"
   },
   {
-    "appid": 784080,
-    "name": "MechWarrior 5: Mercenaries"
+    "appid": 254700,
+    "name": "Resident Evil 4 (2005)"
   },
   {
-    "appid": 1262560,
-    "name": "Need for Speed™ Most Wanted"
+    "appid": 504230,
+    "name": "Celeste"
   },
   {
-    "appid": 4904200,
-    "name": "Civitas: World Simulator"
+    "appid": 1604030,
+    "name": "V Rising"
+  },
+  {
+    "appid": 5066010,
+    "name": "Here Comes the Horde"
+  },
+  {
+    "appid": 2825530,
+    "name": "Beholder: Conductor"
+  },
+  {
+    "appid": 1636440,
+    "name": "SILENT HILL: Townfall"
+  },
+  {
+    "appid": 2168680,
+    "name": "Nuclear Option"
+  },
+  {
+    "appid": 1335830,
+    "name": "Len's Island"
+  },
+  {
+    "appid": 686810,
+    "name": "Hell Let Loose"
+  },
+  {
+    "appid": 2684630,
+    "name": "Endacopia"
+  },
+  {
+    "appid": 1262350,
+    "name": "SIGNALIS"
+  },
+  {
+    "appid": 2397300,
+    "name": "Half Sword"
+  },
+  {
+    "appid": 860510,
+    "name": "Little Nightmares II"
   },
   {
     "appid": 659920,
     "name": "Transports"
   },
   {
-    "appid": 4559930,
-    "name": "Oboro no Ichi"
-  },
-  {
-    "appid": 2879840,
-    "name": "Escape Simulator 2"
-  },
-  {
-    "appid": 934700,
-    "name": "Dead Island 2"
-  },
-  {
-    "appid": 552100,
-    "name": "Brick Rigs"
-  },
-  {
-    "appid": 209000,
-    "name": "Batman™: Arkham Origins"
-  },
-  {
-    "appid": 33230,
-    "name": "Assassin's Creed 2"
-  },
-  {
-    "appid": 214950,
-    "name": "Total War: ROME II - Emperor Edition"
-  },
-  {
-    "appid": 1465460,
-    "name": "Infection Free Zone"
-  },
-  {
-    "appid": 368500,
-    "name": "Assassin's Creed® Syndicate"
-  },
-  {
-    "appid": 362890,
-    "name": "Black Mesa"
+    "appid": 2871520,
+    "name": "Deep Dish Dungeon"
   },
   {
     "appid": 5531750,
     "name": "Hegemony"
   },
   {
-    "appid": 4230380,
-    "name": "Tinker Islands"
+    "appid": 4601470,
+    "name": "Going my way?"
   },
   {
-    "appid": 3446770,
-    "name": "Sakura Arms ~Radiant Duels~"
+    "appid": 4528040,
+    "name": "Sol One"
   },
   {
-    "appid": 2276980,
-    "name": "FACEMINER"
+    "appid": 2060160,
+    "name": "The Farmer Was Replaced"
   },
   {
-    "appid": 2744880,
-    "name": "Climber Animals: Together"
-  },
-  {
-    "appid": 2698940,
-    "name": "The Crew Motorfest"
-  },
-  {
-    "appid": 1681430,
-    "name": "RoboCop: Rogue City"
-  },
-  {
-    "appid": 1244460,
-    "name": "Jurassic World Evolution 2"
-  },
-  {
-    "appid": 625960,
-    "name": "Stoneshard"
-  },
-  {
-    "appid": 3728280,
-    "name": "Kisaragi"
-  },
-  {
-    "appid": 4654240,
-    "name": "Beyond The Blight"
+    "appid": 3782840,
+    "name": "Mingle"
   },
   {
     "appid": 5129200,
     "name": "President FC: Football Club Owner"
   },
   {
-    "appid": 3045200,
-    "name": "Beatblock"
+    "appid": 2229850,
+    "name": "Command & Conquer Red Alert™ 2 and Yuri’s Revenge™"
   },
   {
-    "appid": 110800,
-    "name": "L.A. Noire"
+    "appid": 1912410,
+    "name": "Minecraft Dungeons II"
   },
   {
-    "appid": 1569580,
-    "name": "Blue Prince"
+    "appid": 3844970,
+    "name": "Burglin' Gnomes"
   },
   {
-    "appid": 4214960,
-    "name": "Romancing SaGa 3: Destinies United"
+    "appid": 1366540,
+    "name": "Dyson Sphere Program"
   },
   {
-    "appid": 5053820,
-    "name": "Mimic Party"
+    "appid": 412020,
+    "name": "Metro Exodus"
   },
   {
-    "appid": 3717070,
-    "name": "WWE 2K26"
+    "appid": 5292920,
+    "name": "Doomsday tidy up"
   },
   {
-    "appid": 1435790,
-    "name": "Escape Simulator"
+    "appid": 5196330,
+    "name": "IT THINKS! - Build Your Own GPU"
   },
   {
-    "appid": 219740,
-    "name": "Don't Starve"
+    "appid": 3699590,
+    "name": "Well Dweller"
   },
   {
-    "appid": 552500,
-    "name": "Warhammer: Vermintide 2"
+    "appid": 4528660,
+    "name": "Dino Epoch: Fantasy Tale"
   },
   {
-    "appid": 782330,
-    "name": "DOOM Eternal"
+    "appid": 2938980,
+    "name": "Unfriendly Friend"
   },
   {
-    "appid": 4607420,
-    "name": "楽園追放 -The Stellar Angel-"
+    "appid": 3372060,
+    "name": "Hell Maiden"
   },
   {
-    "appid": 1897860,
-    "name": "Sunken Realms"
+    "appid": 3215050,
+    "name": "Surviving Mars: Relaunched"
+  },
+  {
+    "appid": 3373500,
+    "name": "Scavland"
+  },
+  {
+    "appid": 3834090,
+    "name": "YAPYAP"
+  },
+  {
+    "appid": 1408080,
+    "name": "Minigame Madness"
+  },
+  {
+    "appid": 3907790,
+    "name": "OxyRail"
   },
   {
     "appid": 2416100,
     "name": "Goodnight Universe"
   },
   {
-    "appid": 304240,
-    "name": "Resident Evil"
-  },
-  {
-    "appid": 3419520,
-    "name": "Quarantine Zone: The Last Check"
-  },
-  {
-    "appid": 620980,
-    "name": "Beat Saber"
-  },
-  {
-    "appid": 1272080,
-    "name": "PAYDAY 3"
-  },
-  {
-    "appid": 1110100,
-    "name": "Power Rangers: Battle for the Grid"
-  },
-  {
-    "appid": 2440760,
-    "name": "GRAVHOUNDS"
+    "appid": 2860490,
+    "name": "Warota: I Live Next to The Demon King's Castle LOL"
   },
   {
     "appid": 21980,
     "name": "Call of Juarez: Bound in Blood"
   },
   {
-    "appid": 2977260,
-    "name": "The Guild 1 Remake: Europa 1410"
+    "appid": 2121510,
+    "name": "Tenebris Somnia"
   },
   {
-    "appid": 108710,
-    "name": "Alan Wake"
+    "appid": 2424420,
+    "name": "Avatar Legends: The Fighting Game"
   },
   {
-    "appid": 1611600,
-    "name": "WARNO"
+    "appid": 1368140,
+    "name": "Corsair Cove"
   },
   {
-    "appid": 1594320,
-    "name": "Captain of Industry"
+    "appid": 33230,
+    "name": "Assassin's Creed 2"
   },
   {
-    "appid": 629730,
-    "name": "Blade and Sorcery"
-  },
-  {
-    "appid": 495420,
-    "name": "State of Decay 2: Juggernaut Edition"
-  },
-  {
-    "appid": 779340,
-    "name": "Total War: THREE KINGDOMS"
+    "appid": 546560,
+    "name": "Half-Life: Alyx"
   },
   {
     "appid": 5358400,
     "name": "Idle Cultivator: Ascend Together"
   },
   {
-    "appid": 3727090,
-    "name": "Horses of Hoofprint Bay"
+    "appid": 3447800,
+    "name": "Recycle Rivals"
   },
   {
-    "appid": 1689620,
-    "name": "BLEACH Rebirth of Souls"
+    "appid": 3739580,
+    "name": "KORRIDOR"
   },
   {
-    "appid": 2486820,
-    "name": "Sonic Racing: CrossWorlds"
+    "appid": 4521650,
+    "name": "Farm & Feast"
   },
   {
-    "appid": 1941540,
-    "name": "Mafia: The Old Country"
+    "appid": 1897860,
+    "name": "Sunken Realms"
   },
   {
-    "appid": 859570,
-    "name": "Secret Neighbor: Hello Neighbor Multiplayer"
+    "appid": 1605850,
+    "name": "ZeroSpace"
   },
   {
-    "appid": 320240,
-    "name": "We Happy Few"
-  },
-  {
-    "appid": 1931860,
-    "name": "OctaRace"
-  },
-  {
-    "appid": 4966990,
-    "name": "Arcane Abyss"
-  },
-  {
-    "appid": 3905010,
-    "name": "ONE PIECE: Grand Gourmet"
-  },
-  {
-    "appid": 4968640,
-    "name": "Japanese Ramen Simulator"
-  },
-  {
-    "appid": 1029780,
-    "name": "Going Medieval"
-  },
-  {
-    "appid": 4065740,
-    "name": "Express Rider Simulator"
-  },
-  {
-    "appid": 4739500,
-    "name": "JOHN GLEEP"
-  },
-  {
-    "appid": 2861730,
-    "name": "Food Devils"
-  },
-  {
-    "appid": 1602000,
-    "name": "Hotel Architect"
+    "appid": 1237950,
+    "name": "STAR WARS™ Battlefront™ II"
   },
   {
     "appid": 1244090,
     "name": "Sea of Stars: Sunset Edition"
   },
   {
-    "appid": 4653530,
-    "name": "Red Rising"
+    "appid": 747660,
+    "name": "Five Nights at Freddy's: Security Breach"
+  },
+  {
+    "appid": 368500,
+    "name": "Assassin's Creed® Syndicate"
+  },
+  {
+    "appid": 4966990,
+    "name": "Arcane Abyss"
+  },
+  {
+    "appid": 2781660,
+    "name": "Dawn of Defense"
+  },
+  {
+    "appid": 2275440,
+    "name": "Solar Nations 2"
+  },
+  {
+    "appid": 2863680,
+    "name": "ZERO PARADES: Director's Cut"
   },
   {
     "appid": 3086630,
     "name": "Mansion Restorator"
   },
   {
-    "appid": 5258340,
-    "name": "One Million Coins"
+    "appid": 5513420,
+    "name": "C.L.T."
   },
   {
-    "appid": 3031880,
-    "name": "Car Park Capital"
+    "appid": 4308420,
+    "name": "Arizona Sunshine®"
   },
   {
-    "appid": 242550,
-    "name": "Rayman® Legends"
+    "appid": 3758950,
+    "name": "Death at Fleming Manor"
   },
   {
-    "appid": 2163330,
-    "name": "Yet Another Zombie Survivors"
+    "appid": 2543830,
+    "name": "Way of the Hunter 2"
   },
   {
-    "appid": 673750,
-    "name": "Super Bunny Man"
+    "appid": 646570,
+    "name": "Slay the Spire"
   },
   {
-    "appid": 637090,
-    "name": "BATTLETECH"
-  },
-  {
-    "appid": 239030,
-    "name": "Papers, Please"
-  },
-  {
-    "appid": 1601580,
-    "name": "Frostpunk 2"
+    "appid": 306130,
+    "name": "The Elder Scrolls® Online"
   },
   {
     "appid": 4232310,
     "name": "StalSide"
   },
   {
-    "appid": 4259360,
-    "name": "Milki Delivery"
+    "appid": 449800,
+    "name": "Attack on Titan / A.O.T. Wings of Freedom"
   },
   {
-    "appid": 5101960,
-    "name": "Dungeons & Dynasties"
+    "appid": 1645820,
+    "name": "SurrounDead"
   },
   {
-    "appid": 2235020,
-    "name": "Contra: Operation Galuga"
+    "appid": 1468810,
+    "name": "鬼谷八荒 Tale of Immortal"
   },
   {
-    "appid": 3654560,
-    "name": "Plants vs. Zombies™: Replanted"
+    "appid": 3045200,
+    "name": "Beatblock"
   },
   {
-    "appid": 3712080,
-    "name": "Funnel Runners"
-  },
-  {
-    "appid": 2212330,
-    "name": "Your Only Move Is HUSTLE"
-  },
-  {
-    "appid": 1164940,
-    "name": "Trepang2"
-  },
-  {
-    "appid": 19680,
-    "name": "Alice: Madness Returns"
-  },
-  {
-    "appid": 389730,
-    "name": "TEKKEN 7"
-  },
-  {
-    "appid": 3444810,
-    "name": "Wonderfall"
-  },
-  {
-    "appid": 2920220,
-    "name": "Terrible Lizards"
-  },
-  {
-    "appid": 4121170,
-    "name": "Fears to Fathom® - Scratch Creek"
-  },
-  {
-    "appid": 1479730,
-    "name": "Commandos: Origins"
-  },
-  {
-    "appid": 243970,
-    "name": "Invisible, Inc."
-  },
-  {
-    "appid": 1432860,
-    "name": "Sun Haven"
+    "appid": 552520,
+    "name": "Far Cry® 5"
   },
   {
     "appid": 5135870,
@@ -3760,187 +3200,103 @@
     "name": "SUSPECIES"
   },
   {
-    "appid": 4080030,
-    "name": "The Message from Deep Space"
+    "appid": 4230380,
+    "name": "Tinker Islands"
   },
   {
-    "appid": 4532500,
-    "name": "Atelier Karia: The Night Kingdom & the Guide of Memories"
+    "appid": 2968420,
+    "name": "PowerWash Simulator 2"
   },
   {
-    "appid": 4507990,
-    "name": "Wo Long 2: Wings of Ember"
+    "appid": 2879840,
+    "name": "Escape Simulator 2"
   },
   {
-    "appid": 2492670,
-    "name": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version"
+    "appid": 2977260,
+    "name": "The Guild 1 Remake: Europa 1410"
   },
   {
-    "appid": 1462810,
-    "name": "WRC 10 FIA World Rally Championship"
+    "appid": 2215200,
+    "name": "LEGO® Batman™: Legacy of the Dark Knight"
   },
   {
-    "appid": 2643390,
-    "name": "Star Trek: Voyager - Across the Unknown"
+    "appid": 2416450,
+    "name": "MOUSE: P.I. For Hire"
   },
   {
-    "appid": 631510,
-    "name": "Devil May Cry HD Collection"
+    "appid": 1824220,
+    "name": "Chivalry 2"
   },
   {
-    "appid": 1114150,
-    "name": "CarX Street"
+    "appid": 4654240,
+    "name": "Beyond The Blight"
   },
   {
-    "appid": 1044720,
-    "name": "Farthest Frontier"
-  },
-  {
-    "appid": 2826790,
-    "name": "Stormforge"
-  },
-  {
-    "appid": 2436940,
-    "name": "Sephiria"
-  },
-  {
-    "appid": 1682970,
-    "name": "Uncrashed : FPV Drone Simulator"
-  },
-  {
-    "appid": 4197610,
-    "name": "Librarian: Tidy Up the Arcane Library!"
-  },
-  {
-    "appid": 1488200,
-    "name": "Symphony of War: The Nephilim Saga"
-  },
-  {
-    "appid": 3405340,
-    "name": "Megabonk"
-  },
-  {
-    "appid": 420530,
-    "name": "OneShot"
-  },
-  {
-    "appid": 17390,
-    "name": "SPORE™"
-  },
-  {
-    "appid": 2384580,
-    "name": "DYNASTY WARRIORS: ORIGINS"
-  },
-  {
-    "appid": 690790,
-    "name": "DiRT Rally 2.0"
-  },
-  {
-    "appid": 516750,
-    "name": "My Summer Car"
-  },
-  {
-    "appid": 379430,
-    "name": "Kingdom Come: Deliverance"
+    "appid": 3595230,
+    "name": "Call of Duty®: Modern Warfare® II"
   },
   {
     "appid": 4369430,
     "name": "Mörker"
   },
   {
-    "appid": 3845070,
-    "name": "Dupery: A Game of Solo Deduction"
+    "appid": 2014780,
+    "name": "X-Plane 12"
   },
   {
-    "appid": 3470960,
-    "name": "Tales of Eternia Remastered"
+    "appid": 666150,
+    "name": "Prehistoric Kingdom"
   },
   {
-    "appid": 4075620,
-    "name": "Combolands: Roguelike Citybuilder"
+    "appid": 3117820,
+    "name": "Sultan's Game"
   },
   {
-    "appid": 2444750,
-    "name": "Shape of Dreams"
+    "appid": 1435790,
+    "name": "Escape Simulator"
   },
   {
-    "appid": 920210,
-    "name": "LEGO® Star Wars™: The Skywalker Saga"
+    "appid": 1934680,
+    "name": "Age of Mythology: Retold"
   },
   {
-    "appid": 951240,
-    "name": "Obenseuer"
+    "appid": 750920,
+    "name": "Shadow of the Tomb Raider: Definitive Edition"
   },
   {
-    "appid": 4218360,
-    "name": "Wall World Strategy"
+    "appid": 2698940,
+    "name": "The Crew Motorfest"
   },
   {
-    "appid": 4705510,
-    "name": "Happy Wheels"
+    "appid": 1689620,
+    "name": "BLEACH Rebirth of Souls"
   },
   {
-    "appid": 2305640,
-    "name": "Bladesong"
+    "appid": 1584090,
+    "name": "Touhou Mystia's Izakaya"
   },
   {
-    "appid": 1805110,
-    "name": "Solarpunk™"
+    "appid": 1693980,
+    "name": "Dead Space"
   },
   {
-    "appid": 2881650,
-    "name": "Content Warning"
+    "appid": 320240,
+    "name": "We Happy Few"
   },
   {
-    "appid": 1963610,
-    "name": "Road to Vostok"
+    "appid": 220200,
+    "name": "Kerbal Space Program"
   },
   {
-    "appid": 1248130,
-    "name": "Farming Simulator 22"
+    "appid": 5053820,
+    "name": "Mimic Party"
   },
   {
-    "appid": 230290,
-    "name": "Universe Sandbox"
+    "appid": 1321680,
+    "name": "Hello Neighbor 2"
   },
   {
-    "appid": 3083300,
-    "name": "Proverbs"
-  },
-  {
-    "appid": 3595270,
-    "name": "Call of Duty®: Modern Warfare® III"
-  },
-  {
-    "appid": 1566200,
-    "name": "Tape to Tape"
-  },
-  {
-    "appid": 1066890,
-    "name": "Automobilista 2"
-  },
-  {
-    "appid": 413410,
-    "name": "Danganronpa: Trigger Happy Havoc"
-  },
-  {
-    "appid": 2273430,
-    "name": "BlazBlue Entropy Effect"
-  },
-  {
-    "appid": 50130,
-    "name": "Mafia II (Classic)"
-  },
-  {
-    "appid": 1118200,
-    "name": "People Playground"
-  },
-  {
-    "appid": 304430,
-    "name": "INSIDE"
-  },
-  {
-    "appid": 493520,
-    "name": "GTFO"
+    "appid": 880940,
+    "name": "Pummel Party"
   }
 ]
